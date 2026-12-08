@@ -1,0 +1,7 @@
+document.addEventListener('DOMContentLoaded',()=>{
+  const button=document.querySelector('.menu-toggle'); const nav=document.querySelector('#main-navigation');
+  if(button&&nav){button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));nav.classList.toggle('is-open',!open)});nav.addEventListener('click',e=>{if(e.target.closest('a')){button.setAttribute('aria-expanded','false');nav.classList.remove('is-open')}})}
+  const hours=document.querySelector('#hours'), rate=document.querySelector('#hourly'), reduction=document.querySelector('#reduction');
+  const hResult=document.querySelector('#hours-result'), mResult=document.querySelector('#money-result');
+  if(hours&&rate&&reduction&&hResult&&mResult){const update=()=>{const h=Number(hours.value),r=Number(rate.value),p=Number(reduction.value);const valid=hours.value!==''&&rate.value!==''&&reduction.value!==''&&h>=0&&h<=10000&&r>=0&&r<=100000&&p>=0&&p<=100;if(!valid){hResult.textContent='—';mResult.textContent='—';return}const monthly=h*52/12*p/100;hResult.textContent=new Intl.NumberFormat('pt-BR',{maximumFractionDigits:1}).format(monthly)+' h';mResult.textContent=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:2}).format(monthly*r)};[hours,rate,reduction].forEach(el=>el.addEventListener('input',update));document.querySelector('#impact-form').addEventListener('submit',e=>e.preventDefault());update()}
+});
