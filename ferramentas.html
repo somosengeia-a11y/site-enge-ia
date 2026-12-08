@@ -1,16 +1,16 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Conheça ferramentas da Enge IA para criação de famílias de fixadores, consulta técnica, bibliotecas de referência e organização da engenharia.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Agentes de IA e ferramentas de engenharia para automatizar tarefas técnicas, consultar conhecimento e coordenar projetos.">
   <meta name="theme-color" content="#091321">
-  <title>Ferramentas de Engenharia | Enge IA</title>
+  <title>IA para Engenharia | Ferramentas e Agentes | Enge IA</title>
   <link rel="icon" type="image/png" href="favicon-prumo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="ferramentas.css?v=1">
+  <link rel="stylesheet" href="ferramentas.css?v=2">
 </head>
 <body class="tools-page">
   <header class="tools-header">
@@ -18,107 +18,164 @@
     <nav aria-label="Navegação principal">
       <a href="index.html">Início</a>
       <a href="servicos.html">Serviços</a>
-      <a href="#catalogo" aria-current="page">Ferramentas</a>
-      <a href="index.html#equipe">Equipe</a>
+      <a href="#aplicacoes" aria-current="page">Aplicações</a>
+      <a href="#central">Agentes</a>
+      <a href="index.html#contato">Contato</a>
     </nav>
-    <a class="tools-header-cta" href="index.html#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+    <a class="tools-header-cta" href="index.html#contato">Desenhar um piloto <span aria-hidden="true">↗</span></a>
   </header>
 
   <main>
     <section class="tools-hero" aria-labelledby="tools-title">
       <div class="tools-hero-copy">
-        <p class="tools-eyebrow"><span></span> ENGENHARIA, COM MAIS CONTEXTO</p>
-        <h1 id="tools-title">Ferramentas que<br><em>entendem o processo.</em></h1>
-        <p class="tools-hero-text">Da especificação de um fixador à organização de um projeto: aplicações para transformar rotinas técnicas em fluxos mais claros, rastreáveis e fáceis de revisar.</p>
+        <p class="tools-eyebrow"><span></span> INTELIGÊNCIA ARTIFICIAL APLICADA À ENGENHARIA</p>
+        <h1 id="tools-title">Menos rotina manual.<br><em>Mais engenharia.</em></h1>
+        <p class="tools-hero-text">Criamos agentes e aplicações que entendem documentos, organizam dados técnicos e coordenam trabalho especializado. Cada solução começa em um gargalo real da sua operação.</p>
         <div class="tools-hero-actions">
-          <a class="tools-button tools-button-primary" href="#catalogo">Explorar ferramentas <span aria-hidden="true">↓</span></a>
-          <a class="tools-text-link" href="index.html#contato">Falar com a equipe <span aria-hidden="true">↗</span></a>
+          <a class="tools-button tools-button-primary" href="#aplicacoes">Veja o que dá para fazer <span aria-hidden="true">↓</span></a>
+          <a class="tools-text-link" href="#central">Entenda os vários agentes <span aria-hidden="true">↘</span></a>
         </div>
-        <div class="tools-hero-meta"><span><b>04</b> aplicações</span><i></i><span>Projetadas para rotinas reais</span></div>
+        <div class="tools-hero-meta"><span>IA + ferramentas técnicas</span><i></i><span>Projetadas para o seu processo</span></div>
       </div>
-      <div class="tools-hero-art">
-        <img src="assets/tools/tool-central.svg" alt="Ilustração de projetos técnicos conectados a etapas de análise e revisão">
-        <span class="art-note art-note-top">IDEIA <b>→</b> PROCESSO</span>
-        <span class="art-note art-note-bottom">PESSOAS + TECNOLOGIA</span>
+      <div class="hero-visual" aria-label="Fluxo ilustrativo de uma solicitação de engenharia apoiada por agentes especializados">
+        <div class="hero-visual-top"><span class="live-dot"></span> FLUXO DE ENGENHARIA <b>01 — 04</b></div>
+        <div class="hero-request"><small>ENTRADA</small><strong>Uma demanda técnica</strong><span>Documentos · dados · objetivo</span></div>
+        <div class="hero-connector"><i></i><span>IA interpreta e organiza</span></div>
+        <div class="hero-agent-row"><div><span>01</span><b>Agente de<br>pesquisa</b></div><div><span>02</span><b>Agente<br>especialista</b></div><div><span>03</span><b>Agente de<br>análise</b></div></div>
+        <div class="hero-connector hero-connector-return"><i></i><span>Coordenação reúne as entregas</span></div>
+        <div class="hero-output"><div><small>SAÍDA PARA REVISÃO</small><strong>Resultado rastreável</strong></div><span class="output-check">✓</span></div>
+        <p class="hero-visual-note">Exemplo de fluxo. Agentes, fontes e pontos de aprovação são configurados para cada operação.</p>
       </div>
       <div class="tools-hero-grid" aria-hidden="true"></div>
     </section>
 
-    <section class="tools-intro" aria-label="Visão geral das ferramentas">
-      <div class="tools-intro-label"><span>01 / VISÃO GERAL</span><b>Uma rotina mais clara começa com a ferramenta certa.</b></div>
-      <p>Cada aplicação cobre uma etapa diferente. Você pode começar por uma tarefa específica e evoluir a solução de acordo com os dados, sistemas e critérios da sua equipe.</p>
+    <section class="tools-intro">
+      <div><span class="section-index">01 / A MUDANÇA NA OPERAÇÃO</span><h2>IA entra na etapa certa.<br><em>O resultado aparece no trabalho.</em></h2></div>
+      <p>Uma aplicação útil deixa claro o que recebe, o que entrega e como a equipe confere o resultado. Os quatro produtos mostram soluções já construídas; o restante do portfólio é desenhado conforme a necessidade.</p>
     </section>
 
-    <section class="tools-catalog" id="catalogo" aria-labelledby="catalog-title">
-      <div class="tools-section-heading">
-        <div><p class="tools-eyebrow tools-eyebrow-dark"><span></span> UM CONJUNTO, DIFERENTES PAPÉIS</p><h2 id="catalog-title">Quatro ferramentas.<br><em>Um fluxo de engenharia.</em></h2></div>
-        <p>Conheça o que cada aplicação faz, quais informações utiliza e onde a revisão técnica entra no processo.</p>
+    <section class="tools-outcomes" aria-labelledby="outcomes-title">
+      <div class="section-heading-row">
+        <div><p class="tools-eyebrow tools-eyebrow-dark"><span></span> VALOR PARA A EMPRESA</p><h2 id="outcomes-title">O que melhora<br><em>no dia a dia.</em></h2></div>
+        <p>A IA apoia o trabalho repetitivo e reúne contexto. A responsabilidade técnica continua com as pessoas que conhecem o projeto.</p>
+      </div>
+      <div class="outcome-grid">
+        <article class="outcome-card"><span class="outcome-number">01</span><div class="outcome-icon">⌕</div><h3>Encontre o que já existe</h3><p>Agentes consultam fontes técnicas e bases autorizadas para localizar componentes, critérios e informações que hoje dependem de busca manual.</p><div class="outcome-result"><b>Na prática</b><span>Menos tempo procurando; mais contexto para escolher.</span></div></article>
+        <article class="outcome-card"><span class="outcome-number">02</span><div class="outcome-icon">⌘</div><h3>Transforme dados em entregas</h3><p>Automatize a organização de requisitos, cálculos, arquivos e documentos em saídas que a equipe consegue conferir e reaproveitar.</p><div class="outcome-result"><b>Na prática</b><span>Entradas organizadas, fontes registradas e revisão mais objetiva.</span></div></article>
+        <article class="outcome-card"><span class="outcome-number">03</span><div class="outcome-icon">⤴</div><h3>Faça o trabalho avançar</h3><p>Distribua etapas entre agentes especialistas, conecte dependências e acompanhe o andamento de uma demanda do início à aprovação.</p><div class="outcome-result"><b>Na prática</b><span>Responsáveis, pendências e próximos passos visíveis.</span></div></article>
+      </div>
+    </section>
+
+    <section class="tools-catalog" id="aplicacoes" aria-labelledby="catalog-title">
+      <div class="section-heading-row catalog-heading">
+        <div><p class="tools-eyebrow tools-eyebrow-dark"><span></span> APLICAÇÕES QUE JÁ ESTAMOS CONSTRUINDO</p><h2 id="catalog-title">Quatro pontos de partida.<br><em>Um portfólio que vai além.</em></h2></div>
+        <p>Estas aplicações resolvem problemas específicos. A mesma base de IA também pode ser configurada para outras tarefas, equipes e sistemas.</p>
       </div>
 
       <div class="tool-card-grid">
         <article class="tool-card" id="gerador">
-          <div class="tool-card-visual"><img src="assets/tools/tool-generator.svg" alt="Desenho técnico ilustrativo de um parafuso com cotas e rosca"></div>
+          <div class="tool-card-visual"><img src="assets/tools/tool-generator.svg" alt="Ilustração técnica de parafuso, parâmetros e dimensões"></div>
           <div class="tool-card-content">
-            <div class="tool-card-top"><span>01 / DESENVOLVIMENTO</span><span class="tool-mark">G</span></div>
+            <div class="tool-card-top"><span>PROJETO DE COMPONENTES</span><span class="tool-mark">01</span></div>
             <h3>Gerador de Fixadores</h3>
-            <p class="tool-card-lead">Estruture uma família de componentes a partir de requisitos técnicos e de uma norma de referência.</p>
-            <ul><li>Organiza parâmetros e documentos de entrada.</li><li>Prepara uma planilha técnica para revisão humana.</li><li>A etapa CAD depende de ambiente compatível e acesso autorizado.</li></ul>
-            <a class="tool-card-link" href="mailto:contato@somosengeia.com.br?subject=Quero%20conhecer%20o%20Gerador%20de%20Fixadores">Solicitar apresentação <span aria-hidden="true">↗</span></a>
+            <p class="tool-card-lead">Informe a norma, a revisão e o documento PDF. A IA interpreta os requisitos e prepara os dados que alimentam a criação de uma família de fixadores no CAD.</p>
+            <div class="tool-detail"><b>Como a IA é usada</b><p>Lê a norma e extrai dimensões, materiais e propriedades aplicáveis para uma planilha rastreável, que a equipe confere antes de seguir para o CAD.</p></div>
+            <div class="tool-detail"><b>O que a equipe recebe</b><p>Uma planilha técnica para revisão. Depois da aprovação explícita, o fluxo pode criar a família e seus membros no ambiente CAD autorizado.</p></div>
+            <div class="tool-gain"><span>GANHO OPERACIONAL</span><p>Menos transcrição manual; cada parâmetro fica ligado à fonte e pode ser conferido antes de virar geometria CAD.</p></div>
+            <small class="tool-limit">A geração CAD depende de licença, estação e acesso às plataformas configuradas. A equipe aprova os dados antes de avançar.</small>
           </div>
         </article>
 
         <article class="tool-card" id="consultor">
-          <div class="tool-card-visual"><img src="assets/tools/tool-consultor.svg" alt="Painel ilustrativo que compara opções de componentes e disponibilidade"></div>
+          <div class="tool-card-visual"><img src="assets/tools/tool-consultor.svg" alt="Interface ilustrativa de busca e comparação de fixadores"></div>
           <div class="tool-card-content">
-            <div class="tool-card-top"><span>02 / CONSULTA TÉCNICA</span><span class="tool-mark">C</span></div>
+            <div class="tool-card-top"><span>BUSCA E DECISÃO TÉCNICA</span><span class="tool-mark">02</span></div>
             <h3>Consultor de Fixadores</h3>
-            <p class="tool-card-lead">Encontre opções por especificação e consulte disponibilidade em uma base de dados autorizada.</p>
-            <ul><li>Pesquisa por tipo, dimensão e descrição.</li><li>Destaca opções disponíveis e critérios usados.</li><li>Resultados refletem a data e a fonte da base conectada.</li></ul>
-            <a class="tool-card-link" href="mailto:contato@somosengeia.com.br?subject=Quero%20conhecer%20o%20Consultor%20de%20Fixadores">Solicitar apresentação <span aria-hidden="true">↗</span></a>
+            <p class="tool-card-lead">Descreva em linguagem natural o fixador de que precisa. A IA consulta os arquivos de estoque e apresenta até três opções livres para você comparar.</p>
+            <div class="tool-detail"><b>Como a IA é usada</b><p>Interpreta o pedido, examina os dados de estoque e prioriza as opções pela aderência técnica, disponibilidade e ausência de alocação.</p></div>
+            <div class="tool-detail"><b>O que a equipe recebe</b><p>Até três opções com código, descrição, dimensões, quantidade disponível, localização, preço e justificativa, além da fonte e da data da base.</p></div>
+            <div class="tool-gain"><span>GANHO OPERACIONAL</span><p>Menos tempo cruzando várias planilhas e mais clareza sobre qual opção está realmente livre para uso.</p></div>
+            <small class="tool-limit">Disponibilidade e precisão dependem da atualização e da qualidade da base de dados da empresa.</small>
           </div>
         </article>
 
         <article class="tool-card" id="biblioteca">
-          <div class="tool-card-visual"><img src="assets/tools/tool-library.svg" alt="Pranchas técnicas e registros de componentes organizados para consulta"></div>
+          <div class="tool-card-visual"><img src="assets/tools/tool-library.svg" alt="Biblioteca visual de componentes, desenhos e referências organizadas"></div>
           <div class="tool-card-content">
-            <div class="tool-card-top"><span>03 / REFERÊNCIAS</span><span class="tool-mark">B</span></div>
+            <div class="tool-card-top"><span>REUSO DE CONHECIMENTO</span><span class="tool-mark">03</span></div>
             <h3>Biblioteca de Fixadores</h3>
-            <p class="tool-card-lead">Organize referências, desenhos e registros estruturados para localizar informações técnicas com mais facilidade.</p>
-            <ul><li>Categorias para diferentes famílias de componentes.</li><li>Referências e dados organizados para pesquisa.</li><li>Revisão e aplicação precisam ser confirmadas pela engenharia.</li></ul>
-            <a class="tool-card-link" href="mailto:contato@somosengeia.com.br?subject=Quero%20conhecer%20a%20Biblioteca%20de%20Fixadores">Solicitar apresentação <span aria-hidden="true">↗</span></a>
+            <p class="tool-card-lead">Um acervo estruturado de parafusos, porcas, arruelas, insertos e rebites, com referências e arquivos para consulta e reutilização.</p>
+            <div class="tool-detail"><b>Como se conecta à IA</b><p>O acervo estruturado serve de fonte para agentes e consultas técnicas: eles podem encontrar itens por família e características e apresentar os arquivos relacionados para avaliação.</p></div>
+            <div class="tool-detail"><b>O que a equipe recebe</b><p>Um item mais fácil de localizar, com sua referência e seus arquivos técnicos reunidos para a equipe avaliar no contexto do projeto.</p></div>
+            <div class="tool-gain"><span>GANHO OPERACIONAL</span><p>Mais reaproveitamento de itens existentes e menos esforço para reconstruir ou procurar componentes já catalogados.</p></div>
+            <small class="tool-limit">A adequação dimensional e normativa de cada item deve ser confirmada antes do uso.</small>
           </div>
         </article>
 
-        <article class="tool-card" id="central">
-          <div class="tool-card-visual"><img src="assets/tools/tool-workflow.svg" alt="Fluxo de projetos, relatórios e tarefas conectados em uma central local"></div>
+        <article class="tool-card central-card" id="central">
+          <div class="tool-card-visual"><img src="assets/tools/tool-workflow.svg" alt="Projetos, tarefas e agentes organizados em uma central de engenharia"></div>
           <div class="tool-card-content">
-            <div class="tool-card-top"><span>04 / OPERAÇÃO</span><span class="tool-mark">E</span></div>
+            <div class="tool-card-top"><span>COORDENAÇÃO DE TRABALHO COM IA</span><span class="tool-mark">04</span></div>
             <h3>Central de Engenharia</h3>
-            <p class="tool-card-lead">Reúna projetos, relatórios e tarefas técnicas em um espaço de trabalho local para a equipe.</p>
-            <ul><li>Organiza projetos e entregas por contexto.</li><li>Acompanha tarefas, dependências e revisões.</li><li>Integrações e agentes dependem da configuração local.</li></ul>
-            <a class="tool-card-link" href="mailto:contato@somosengeia.com.br?subject=Quero%20conhecer%20a%20Central%20de%20Engenharia">Solicitar apresentação <span aria-hidden="true">↗</span></a>
+            <p class="tool-card-lead">Vários agentes de IA trabalham em uma mesma demanda, cada um com uma função. A Central distribui as etapas, mantém o contexto do projeto e reúne as entregas para revisão da equipe.</p>
+            <div class="tool-detail"><b>Como a IA é usada</b><p>Um agente coordenador entende o pedido e o divide em tarefas. Agentes especialistas pesquisam, analisam e preparam partes da entrega; a coordenação acompanha dependências e consolida os resultados.</p></div>
+            <div class="tool-detail"><b>O que a equipe recebe</b><p>Um quadro único com projetos, relatórios, tarefas, responsáveis, relações entre etapas, histórico e pontos de aprovação.</p></div>
+            <div class="tool-gain"><span>GANHO OPERACIONAL</span><p>Mais trabalho técnico em paralelo, menos coordenação manual e uma visão clara do que está pronto, pendente ou aguardando decisão.</p></div>
+            <small class="tool-limit">A Central é uma aplicação local e requer a configuração do ambiente e dos acessos. Pessoas da equipe revisam as conclusões antes da aprovação final.</small>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="tools-flow" aria-labelledby="flow-title">
-      <div class="tools-flow-heading"><p class="tools-eyebrow"><span></span> DO DESAFIO AO PILOTO</p><h2 id="flow-title">A ferramenta acompanha<br><em>o método da sua equipe.</em></h2><p>Uma implantação bem definida deixa claro o que entra, quem revisa e como medir o resultado.</p></div>
-      <div class="tools-flow-steps">
-        <article><span>01</span><h3>Entender</h3><p>Mapeamos a tarefa, os dados e o resultado esperado.</p></article>
-        <article><span>02</span><h3>Configurar</h3><p>Definimos ambiente, permissões e critérios de uso.</p></article>
-        <article><span>03</span><h3>Revisar</h3><p>Profissionais validam entradas, resultados e limites.</p></article>
-        <article><span>04</span><h3>Evoluir</h3><p>O piloto ganha novas etapas conforme a necessidade.</p></article>
+    <section class="central-deep-dive" aria-labelledby="central-title">
+      <div class="central-copy">
+        <p class="tools-eyebrow"><span></span> COMO OS AGENTES TRABALHAM JUNTOS</p>
+        <h2 id="central-title">Não é um agente<br>sozinho. É uma <em>equipe de IA.</em></h2>
+        <p>Na Central, vários agentes especializados podem colaborar numa entrega. Cada um executa uma parte da tarefa; a coordenação conecta o trabalho e deixa os pontos de revisão visíveis.</p>
+        <div class="central-benefit-list"><div><b>01</b><span><strong>Especialização</strong> — cada agente recebe um papel e uma tarefa claros.</span></div><div><b>02</b><span><strong>Paralelismo</strong> — etapas independentes podem avançar ao mesmo tempo.</span></div><div><b>03</b><span><strong>Controle</strong> — dependências, tentativas e aprovações ficam acompanháveis.</span></div></div>
       </div>
-      <div class="tools-flow-foot"><span>ENGENHARIA COM CONTEXTO</span><span>01 — 04</span></div>
+      <div class="agent-diagram" role="img" aria-label="Diagrama de coordenação entre agentes de IA: gerente, coordenador, agentes especialistas e analistas, com revisão humana ao final">
+        <div class="diagram-head"><span>UMA DEMANDA · VÁRIOS AGENTES</span><span class="diagram-badge">CENTRAL DE ENGENHARIA</span></div>
+        <div class="agent-node agent-lead"><span class="agent-avatar">G</span><div><b>Agente gerente</b><small>entende o objetivo e planeja as etapas</small></div><span class="node-status">ORQUESTRA</span></div>
+        <div class="diagram-branch"><span></span><i></i><i></i><i></i></div>
+        <div class="agent-children">
+          <div class="agent-node"><span class="agent-avatar avatar-blue">C</span><div><b>Coordenador</b><small>organiza o fluxo do projeto</small></div></div>
+          <div class="agent-node"><span class="agent-avatar avatar-violet">E</span><div><b>Especialista</b><small>pesquisa e resolve uma etapa</small></div></div>
+          <div class="agent-node"><span class="agent-avatar avatar-cyan">A</span><div><b>Analista</b><small>confere dados e prepara a saída</small></div></div>
+        </div>
+        <div class="diagram-merge"><i></i><span>tarefas + dependências + histórico</span><i></i></div>
+        <div class="agent-review"><span class="review-icon">✓</span><div><b>Revisão da equipe</b><small>confere, aprova e decide os próximos passos</small></div><span class="human-label">PESSOAS NO CONTROLE</span></div>
+        <div class="diagram-foot"><span>PROJETO</span><span>↗</span><span>EXECUÇÃO</span><span>↗</span><span>ENTREGA REVISADA</span></div>
+      </div>
     </section>
 
-    <section class="tools-access" aria-labelledby="access-title">
-      <div class="tools-access-art"><img src="assets/tools/tool-review.svg" alt="Pessoa revisando um esquema técnico antes de aprovar uma etapa"></div>
-      <div class="tools-access-copy"><p class="tools-eyebrow tools-eyebrow-dark"><span></span> ACESSO E RESPONSABILIDADE</p><h2 id="access-title">Dados técnicos<br><em>merecem contexto.</em></h2><p>O acesso às versões operacionais, às bases e às integrações é combinado conforme cada projeto. A equipe define as permissões, a origem dos dados e os pontos de revisão antes de usar a ferramenta.</p><a class="tools-button tools-button-dark" href="index.html#contato">Converse sobre sua aplicação <span aria-hidden="true">↗</span></a><small>O site apresenta as ferramentas; não consulta estoques nem processa arquivos técnicos.</small></div>
+    <section class="portfolio" aria-labelledby="portfolio-title">
+      <div class="section-heading-row">
+        <div><p class="tools-eyebrow tools-eyebrow-dark"><span></span> UM PORTFÓLIO EM EVOLUÇÃO</p><h2 id="portfolio-title">Não fazemos só ferramentas.<br><em>Montamos a solução completa.</em></h2></div>
+        <p>Agentes, automações e interfaces podem ser combinados em um fluxo único — da consulta de um documento à entrega revisada.</p>
+      </div>
+      <div class="portfolio-grid">
+        <article><span>01 / CONHECIMENTO</span><h3>Pesquisa técnica com contexto</h3><p>Encontre critérios, instruções e respostas em documentos autorizados, com referência à origem para facilitar a conferência.</p><div class="portfolio-tags"><i>documentos</i><i>busca semântica</i><i>fontes</i></div></article>
+        <article><span>02 / DADOS</span><h3>Análise e preparação</h3><p>Organize planilhas, medições e parâmetros; compare cenários e prepare informações para a avaliação de especialistas.</p><div class="portfolio-tags"><i>planilhas</i><i>comparativos</i><i>cálculos</i></div></article>
+        <article><span>03 / CAD</span><h3>Automação de projeto</h3><p>Conecte requisitos a rotinas de CAD, criação de famílias e documentação técnica, conforme o ambiente de engenharia.</p><div class="portfolio-tags"><i>componentes</i><i>famílias</i><i>documentação</i></div></article>
+        <article><span>04 / OPERAÇÃO</span><h3>Coordenação de processos</h3><p>Use agentes para classificar demandas, montar tarefas, distribuir etapas e acompanhar aprovações em um fluxo rastreável.</p><div class="portfolio-tags"><i>triagem</i><i>tarefas</i><i>aprovações</i></div></article>
+        <article><span>05 / RELATÓRIOS</span><h3>Entregas técnicas organizadas</h3><p>Reúna contribuições de diferentes agentes, preencha estruturas de relatório e encaminhe o material para revisão responsável.</p><div class="portfolio-tags"><i>consolidação</i><i>templates</i><i>revisão</i></div></article>
+        <article class="portfolio-callout"><span>SEU PROCESSO PODE SER O PRÓXIMO</span><h3>Uma oportunidade diferente?</h3><p>Mapeamos o gargalo e propomos um piloto com escopo, responsáveis e critérios de sucesso definidos.</p><a href="index.html#contato">Conte o desafio <span aria-hidden="true">↗</span></a></article>
+      </div>
+      <p class="portfolio-note">Estas capacidades ampliam as quatro ferramentas apresentadas. Elas são módulos possíveis de desenvolver ou integrar — escopo, dados e nível de autonomia são definidos com a equipe antes do projeto.</p>
+    </section>
+
+    <section class="measurement">
+      <div class="measurement-copy"><p class="tools-eyebrow"><span></span> RESULTADOS QUE DÁ PARA ACOMPANHAR</p><h2>Benefício bom é<br>benefício <em>medido.</em></h2><p>Não prometemos percentuais sem conhecer sua linha de base. No piloto, comparamos o processo atual com o processo apoiado por IA.</p><a class="tools-button tools-button-primary" href="index.html#contato">Definir métricas do piloto <span aria-hidden="true">↗</span></a></div>
+      <div class="metric-list"><div><span>01</span><b>Tempo por tarefa</b><small>Quanto leva hoje e quanto leva com a automação.</small><i>min / entrega</i></div><div><span>02</span><b>Retrabalho</b><small>Quantas correções e buscas repetidas são necessárias.</small><i>revisões / ciclo</i></div><div><span>03</span><b>Cobertura e qualidade</b><small>Se os dados e critérios exigidos foram incluídos.</small><i>itens verificados</i></div><div><span>04</span><b>Fluxo de trabalho</b><small>Onde as demandas aguardam, avançam ou travam.</small><i>etapas / prazo</i></div></div>
+    </section>
+
+    <section class="tools-final">
+      <div><p class="tools-eyebrow tools-eyebrow-dark"><span></span> COMECE PELO GARGALO</p><h2>Qual etapa técnica<br>toma mais tempo da sua equipe?</h2><p>Vamos desenhar uma aplicação de IA que resolva um problema concreto e mostrar como avaliar o resultado.</p></div>
+      <a class="tools-button tools-button-dark" href="index.html#contato">Falar com a Enge IA <span aria-hidden="true">↗</span></a>
     </section>
   </main>
 
-  <footer class="tools-footer"><a href="index.html" aria-label="Enge IA, página inicial"><img src="engeia-logo.svg?v=41" alt="Enge IA"></a><p>Inteligência que move negócios.</p><span>© 2026 Enge IA</span></footer>
+  <footer class="tools-footer"><a href="index.html" aria-label="Enge IA, página inicial"><img src="engeia-logo.svg?v=41" alt="Enge IA"></a><p>IA aplicada a desafios reais de engenharia.</p><a href="mailto:contato@somosengeia.com.br">contato@somosengeia.com.br</a><span>© 2026 Enge IA</span></footer>
 </body>
 </html>
