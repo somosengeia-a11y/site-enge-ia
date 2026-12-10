@@ -40,3 +40,5 @@
 .software-subtitle{margin:26px 0 12px;font-size:clamp(17px,2.5vw,22px)}
 .software-grid .sap-logo{filter:invert(34%) sepia(94%) saturate(1651%) hue-rotate(171deg) brightness(91%) contrast(103%)}
 .erp-grid{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.software-grid .software-app-icon{width:40px;height:40px}
+.software-product-label{font-size:clamp(16px,2vw,23px);font-weight:750;color:#234a66;letter-spacing:-.035em}

@@ -3,4 +3,9 @@
 .service-video figcaption{color:#52647a;font-size:12px;line-height:1.42;margin-top:7px}
 .service-video-section{width:min(960px,calc(100% - 40px));margin:32px auto 26px}
 .service-video-section h2{color:#11223a;font-size:clamp(23px,4vw,34px);margin:0 0 13px}
-.commercial-card .service-video{margin-top:3px}
+.commercial-card .service-video{margin-top:3px}.commercial-demo-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+.commercial-demo-grid .commercial-card{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);align-items:center;gap:clamp(16px,3vw,36px);padding:clamp(13px,2.2vw,24px)}
+.commercial-demo-grid .service-video{margin:0}
+.commercial-demo-grid .commercial-demo-copy{min-width:0}
+.commercial-demo-grid .commercial-gain{margin-top:13px}
+@media(max-width:850px){.commercial-demo-grid .commercial-card{grid-template-columns:minmax(0,1fr);gap:13px}}
