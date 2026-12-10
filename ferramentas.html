@@ -11,47 +11,90 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="ferramentas.css?v=3">
-</head>
+  <link rel="stylesheet" href="ambientes-3d.css?v=10">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+  <script type="module" src="ambientes-3d.js?v=10"></script>
+<link rel="stylesheet" href="site-shell.css?v=1"><script defer src="site-shell.js?v=1"></script></head>
 <body class="tools-page">
-  <header class="tools-header">
-    <a class="tools-brand" href="index.html" aria-label="Enge IA, página inicial"><img src="engeia-logo.svg?v=41" alt="Enge IA"></a>
-    <nav aria-label="Navegação principal">
-      <a href="index.html">Início</a>
-      <a href="servicos.html">Serviços</a>
-      <a href="#aplicacoes" aria-current="page">Aplicações</a>
-      <a href="#central">Agentes</a>
-      <a href="index.html#contato">Contato</a>
-    </nav>
-    <a class="tools-header-cta" href="index.html#contato">Desenhar um piloto <span aria-hidden="true">↗</span></a>
-  </header>
+  <header class="site-header"><a class="brand" href="index.html#inicio" aria-label="Enge IA, início"><span class="brand-image"><img src="engeia-logo.svg?v=41" alt="Enge IA"></span></a><nav id="main-navigation" aria-label="Menu principal"><a href="servicos.html">Serviços</a><a href="ferramentas.html" aria-current="page">Ferramentas</a><a href="index.html#como-funciona">Como funciona</a><a href="index.html#setores">Para seu negócio</a><a href="index.html#impacto">Simulador</a><a href="index.html#equipe">Equipe</a></nav><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span class="sr-only">Abrir menu</span></button><a class="nav-button" href="index.html#contato">Vamos conversar <span>↗</span></a></header>
 
   <main>
-    <section class="tools-hero" aria-labelledby="tools-title">
-      <div class="tools-hero-copy">
-        <p class="tools-eyebrow"><span></span> INTELIGÊNCIA ARTIFICIAL APLICADA À ENGENHARIA</p>
-        <h1 id="tools-title">Menos rotina manual.<br><em>Mais engenharia.</em></h1>
-        <p class="tools-hero-text">Criamos agentes e aplicações que entendem documentos, organizam dados técnicos e coordenam trabalho especializado. Cada solução começa em um gargalo real da sua operação.</p>
-        <div class="tools-hero-actions">
-          <a class="tools-button tools-button-primary" href="#aplicacoes">Veja o que dá para fazer <span aria-hidden="true">↓</span></a>
-          <a class="tools-text-link" href="#central">Entenda os vários agentes <span aria-hidden="true">↘</span></a>
+    <section class="engineering-demo" id="central" aria-labelledby="central-heading"><div class="page-shell">
+    <section class="intro">
+      <p class="kicker"><i></i> FERRAMENTAS DA ENGE IA</p>
+      <div class="intro-line">
+        <div><h1 id="central-heading">Central de <em>Engenharia</em></h1><p>Explore seis operações em 3D. Veja como equipes e agentes especializados podem coordenar tarefas, identificar gargalos e acompanhar pendências.</p></div>
+        <div class="controls" aria-label="Controles da cena">
+          <button class="scene-tab active" data-environment="shop" id="shopTab" type="button" aria-pressed="true">Oficina mecânica</button>
+          <button class="scene-tab" data-environment="hangar" id="hangarTab" type="button" aria-pressed="false">Hangar</button>
+          <button class="scene-tab" data-environment="mine" type="button" aria-pressed="false">Mineração</button>
+          <button class="scene-tab" data-environment="law" type="button" aria-pressed="false">Advocacia</button>
+          <button class="scene-tab" data-environment="hospital" type="button" aria-pressed="false">Hospital</button>
+          <button class="scene-tab" data-environment="build" type="button" aria-pressed="false">Construtora</button>
         </div>
-        <div class="tools-hero-meta"><span>IA + ferramentas técnicas</span><i></i><span>Projetadas para o seu processo</span></div>
       </div>
-      <div class="hero-visual" aria-label="Fluxo ilustrativo de uma solicitação de engenharia apoiada por agentes especializados">
-        <div class="hero-visual-top"><span class="live-dot"></span> FLUXO DE ENGENHARIA <b>01 — 04</b></div>
-        <div class="hero-request"><small>ENTRADA</small><strong>Uma demanda técnica</strong><span>Documentos · dados · objetivo</span></div>
-        <div class="hero-connector"><i></i><span>IA interpreta e organiza</span></div>
-        <div class="hero-agent-row"><div><span>01</span><b>Agente de<br>pesquisa</b></div><div><span>02</span><b>Agente<br>especialista</b></div><div><span>03</span><b>Agente de<br>análise</b></div></div>
-        <div class="hero-connector hero-connector-return"><i></i><span>Coordenação reúne as entregas</span></div>
-        <div class="hero-output"><div><small>SAÍDA PARA REVISÃO</small><strong>Resultado rastreável</strong></div><span class="output-check">✓</span></div>
-        <p class="hero-visual-note">Exemplo de fluxo. Agentes, fontes e pontos de aprovação são configurados para cada operação.</p>
-      </div>
-      <div class="tools-hero-grid" aria-hidden="true"></div>
     </section>
+    <section class="workspace" aria-label="Ambiente tridimensional interativo">
+      <div class="scene-card">
+        <div class="scene-head">
+          <div><span class="scene-name" id="sceneName">OFICINA MECÂNICA</span><span class="scene-subtitle" id="sceneSubtitle">3 baias · 3 veículos · equipe de manutenção</span></div>
+          <div class="scene-actions"><span class="active-state"><i></i><span id="sceneActivity">OPERAÇÃO EM ANDAMENTO</span></span><button class="icon-action" id="motionToggle" type="button" aria-pressed="true">Ⅱ <span>Pausar equipe</span></button><button class="icon-action" id="resetView" type="button" aria-label="Restaurar enquadramento">⤢</button></div>
+        </div>
+        <div class="scene-view" id="sceneView">
+          <canvas id="world" aria-label="Cena 3D interativa de uma oficina mecânica. Arraste para girar, use a roda para aproximar e clique em um veículo para ver sua equipe."></canvas>
+          <div class="scene-corner top-left"><span class="corner-mark">✳</span><span id="environmentLabel">CENTRO DE MANUTENÇÃO · SETOR A</span></div>
+          <div class="scene-corner bottom-left"><span>ARRASTE PARA GIRAR</span><i></i><span>RODA PARA ZOOM</span></div>
+          <div class="scene-stats" id="sceneStats" aria-live="polite"><b>03</b> VEÍCULOS <i></i> <b>04</b> MECÂNICOS</div>
+          <div class="loading" id="loading"><span></span><b>Preparando ambiente 3D…</b></div>
+        </div>
+      </div>
+      <aside class="detail-panel" aria-live="polite">
+        <div class="facility-controls">
+          <label for="stationSelect">Local de trabalho</label>
+          <select id="stationSelect"><option value="">Visão geral</option></select>
+          <div class="tour-controls" aria-label="Passeio pelas vistas">
+            <button class="icon-action" id="tourToggle" type="button">Pausar passeio</button>
+            <button class="icon-action" id="nextView" type="button">Próxima vista</button>
+            <small id="tourPosition" aria-live="off"></small>
+          </div>
+          <button class="icon-action" id="roofToggle" type="button" aria-pressed="false">Mostrar cobertura</button>
+        </div>
+        <div class="detail-kicker"><span>DETALHE SELECIONADO</span><span class="detail-index" id="detailIndex">01</span></div>
+        <h2 id="assetName">Baia de manutenção</h2>
+        <p class="asset-description" id="assetDescription">Três frentes de serviço organizadas para inspeção, diagnóstico e manutenção preventiva.</p>
+        <p class="scene-pending" id="stationPending" hidden></p>
+        <div class="divider"></div>
+        <div class="detail-label">EQUIPE NESTE PONTO</div>
+        <div class="mechanics-list" id="mechanicsList">
+          <div class="mechanic-row"><span class="mechanic-avatar">M</span><span><b>Equipe de diagnóstico</b><small>Verificação inicial</small></span><i></i></div>
+          <div class="mechanic-row"><span class="mechanic-avatar mint">M</span><span><b>Equipe de manutenção</b><small>Inspeção de componentes</small></span><i class="working"></i></div>
+        </div>
+        <div class="detail-note"><span>↳</span><p>Selecione uma área, veículo ou profissional na cena para ver os detalhes.</p></div>
+        <div class="scene-legend"><span><i class="legend-working"></i>Em serviço</span><span><i class="legend-moving"></i>Em deslocamento</span></div>
+      </aside>
+    </section>
+    <section id="sectorFlow" class="sector-flow" aria-label="Etapas do fluxo de trabalho" hidden></section>
+    <section class="operations-guide" aria-labelledby="operations-title">
+      <div class="operations-intro">
+        <p class="kicker">COMO O CLIENTE USARIA ESTA VISÃO</p>
+        <h2 id="operations-title" data-operations="title"></h2>
+        <p data-operations="intro"></p>
+      </div>
+      <div class="operations-grid">
+        <article><h3>Uma decisão no dia a dia</h3><p data-operations="example"></p></article>
+        <article><h3>Onde a IA ajudaria</h3><p data-operations="ai"></p></article>
+        <article><h3>O que o cliente pode medir</h3><p data-operations="metrics"></p></article>
+        <article><h3>Dados que alimentariam a visão</h3><p data-operations="inputs"></p></article>
+      </div>
+      <p class="operations-caption">Cenário ilustrativo. A prévia usa dados simulados e apresenta os indicadores que o cliente poderia acompanhar em uma implantação.</p>
+    </section>
+    <p class="demo-footnote">Demonstração visual com equipes, tarefas e pendências simuladas. <a href="central.html">Veja também o fluxo dos agentes de IA</a>.</p>
+    <p class="demo-footnote">Modelos: <a href="assets/ambientes-3d/flight-credits.md">Flightradar24 / FlightGear</a>, <a href="assets/ambientes-3d/car-credits.md">artistas dos veículos e OBD Car Models</a>.</p>
+  </div></section>
 
     <section class="tools-intro">
       <div><span class="section-index">01 / A MUDANÇA NA OPERAÇÃO</span><h2>IA entra na etapa certa.<br><em>O resultado aparece no trabalho.</em></h2></div>
-      <p>Uma aplicação útil deixa claro o que recebe, o que entrega e como a equipe confere o resultado. Os quatro produtos mostram soluções já construídas; o restante do portfólio é desenhado conforme a necessidade.</p>
+      <p>Uma aplicação útil deixa claro o que recebe, o que entrega e como a equipe confere o resultado. A Central e as ferramentas abaixo mostram soluções já construídas; o restante do portfólio é desenhado conforme a necessidade.</p>
     </section>
 
     <section class="tools-outcomes" aria-labelledby="outcomes-title">
@@ -68,7 +111,7 @@
 
     <section class="tools-catalog" id="aplicacoes" aria-labelledby="catalog-title">
       <div class="section-heading-row catalog-heading">
-        <div><p class="tools-eyebrow tools-eyebrow-dark"><span></span> APLICAÇÕES QUE JÁ ESTAMOS CONSTRUINDO</p><h2 id="catalog-title">Quatro pontos de partida.<br><em>Um portfólio que vai além.</em></h2></div>
+        <div><p class="tools-eyebrow tools-eyebrow-dark"><span></span> APLICAÇÕES QUE JÁ ESTAMOS CONSTRUINDO</p><h2 id="catalog-title">Ferramentas para<br><em>o trabalho técnico.</em></h2></div>
         <p>Estas aplicações resolvem problemas específicos. A mesma base de IA também pode ser configurada para outras tarefas, equipes e sistemas.</p>
       </div>
 
@@ -109,21 +152,6 @@
             <div class="tool-detail"><b>O que a equipe recebe</b><p>Um item mais fácil de localizar, com sua referência e seus arquivos técnicos reunidos para a equipe avaliar no contexto do projeto.</p></div>
             <div class="tool-gain"><span>GANHO OPERACIONAL</span><p>Mais reaproveitamento de itens existentes e menos esforço para reconstruir ou procurar componentes já catalogados.</p></div>
             <small class="tool-limit">A adequação dimensional e normativa de cada item deve ser confirmada antes do uso.</small>
-          </div>
-        </article>
-
-        <article class="tool-card central-card" id="central">
-          <div class="tool-card-visual"><img src="assets/tools/tool-workflow.svg" alt="Projetos, tarefas e agentes organizados em uma central de engenharia"></div>
-          <div class="tool-card-content">
-            <div class="tool-card-top"><span>COORDENAÇÃO DE TRABALHO COM IA</span><span class="tool-mark">04</span></div>
-            <h3>Central de Engenharia</h3>
-            <p class="tool-card-lead">Vários agentes de IA trabalham em uma mesma demanda, cada um com uma função. A Central distribui as etapas, mantém o contexto do projeto e reúne as entregas para revisão da equipe.</p>
-            <div class="tool-detail"><b>Como a IA é usada</b><p>Um agente coordenador entende o pedido e o divide em tarefas. Agentes especialistas pesquisam, analisam e preparam partes da entrega; a coordenação acompanha dependências e consolida os resultados.</p></div>
-            <div class="tool-detail"><b>O que a equipe recebe</b><p>Um quadro único com projetos, relatórios, tarefas, responsáveis, relações entre etapas, histórico e pontos de aprovação.</p></div>
-            <div class="tool-gain"><span>GANHO OPERACIONAL</span><p>Mais trabalho técnico em paralelo, menos coordenação manual e uma visão clara do que está pronto, pendente ou aguardando decisão.</p></div>
-            <a class="central-demo-link" href="central.html">Explore a demonstração interativa <span>↗</span></a>
-            <a class="central-demo-link" href="ambientes-3d.html">Explore os ambientes 3D <span>↗</span></a>
-            <small class="tool-limit">A tela é uma demonstração com dados fictícios. A operação com agentes reais requer configuração do ambiente e dos acessos; a equipe revisa as conclusões antes da aprovação final.</small>
           </div>
         </article>
       </div>
@@ -178,6 +206,6 @@
     </section>
   </main>
 
-  <footer class="tools-footer"><a href="index.html" aria-label="Enge IA, página inicial"><img src="engeia-logo.svg?v=41" alt="Enge IA"></a><p>IA aplicada a desafios reais de engenharia.</p><a href="mailto:contato@somosengeia.com.br">contato@somosengeia.com.br</a><span>© 2026 Enge IA</span></footer>
+  <footer class="site-footer"><a class="brand" href="index.html#inicio"><span class="brand-image"><img src="engeia-logo.svg?v=41" alt="Enge IA"></span></a><p>Inteligência que move negócios.</p><span>© 2026 Enge IA</span></footer>
 </body>
 </html>

@@ -3,95 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1420">
-  <meta name="description" content="Explore uma oficina mecânica e um hangar 3D com equipes trabalhando em cada veículo e aeronave.">
-  <title>Ambientes 3D de Engenharia | Enge IA</title>
-  <link rel="icon" type="image/svg+xml" href="engeia-logo.svg?v=41">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="ambientes-3d.css">
-  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
-  <script type="module" src="ambientes-3d.js"></script>
+  <title>Central de Engenharia | Enge IA</title>
+  <link rel="canonical" href="https://somosengeia.com.br/ferramentas.html#central">
+  <script>location.replace('ferramentas.html' + location.search + '#central');</script>
 </head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="index.html" aria-label="Enge IA, página inicial"><img src="engeia-logo.svg?v=41" alt="Enge IA"></a>
-    <div class="top-divider"></div>
-    <a class="back-link" href="central.html">← <span>Central de Engenharia</span></a>
-    <span class="top-context">SIMULAÇÃO VISUAL 3D</span>
-  </header>
-  <main class="page-shell">
-    <section class="intro">
-      <p class="kicker"><i></i> AMBIENTES DE ENGENHARIA</p>
-      <div class="intro-line">
-        <div><h1>Equipes técnicas, <em>em ação.</em></h1><p>Explore seis operações, acompanhe as equipes em movimento e selecione um posto para ver o que está acontecendo.</p></div>
-        <div class="controls" aria-label="Controles da cena">
-          <button class="scene-tab active" data-environment="shop" id="shopTab" type="button" aria-pressed="true">Oficina mecânica</button>
-          <button class="scene-tab" data-environment="hangar" id="hangarTab" type="button" aria-pressed="false">Hangar</button>
-          <button class="scene-tab" data-environment="mine" type="button" aria-pressed="false">Mineração</button>
-          <button class="scene-tab" data-environment="law" type="button" aria-pressed="false">Advocacia</button>
-          <button class="scene-tab" data-environment="hospital" type="button" aria-pressed="false">Hospital</button>
-          <button class="scene-tab" data-environment="build" type="button" aria-pressed="false">Construtora</button>
-        </div>
-      </div>
-    </section>
-    <section class="workspace" aria-label="Ambiente tridimensional interativo">
-      <div class="scene-card">
-        <div class="scene-head">
-          <div><span class="scene-name" id="sceneName">OFICINA MECÂNICA</span><span class="scene-subtitle" id="sceneSubtitle">3 baias · 3 veículos · equipe de manutenção</span></div>
-          <div class="scene-actions"><span class="active-state"><i></i><span id="sceneActivity">OPERAÇÃO EM ANDAMENTO</span></span><button class="icon-action" id="motionToggle" type="button" aria-pressed="true">Ⅱ <span>Pausar equipe</span></button><button class="icon-action" id="resetView" type="button" aria-label="Restaurar enquadramento">⤢</button></div>
-        </div>
-        <div class="scene-view" id="sceneView">
-          <canvas id="world" aria-label="Cena 3D interativa de uma oficina mecânica. Arraste para girar, use a roda para aproximar e clique em um veículo para ver sua equipe."></canvas>
-          <div class="scene-corner top-left"><span class="corner-mark">✳</span><span id="environmentLabel">CENTRO DE MANUTENÇÃO · SETOR A</span></div>
-          <div class="scene-corner bottom-left"><span>ARRASTE PARA GIRAR</span><i></i><span>RODA PARA ZOOM</span></div>
-          <div class="scene-stats" id="sceneStats" aria-live="polite"><b>03</b> VEÍCULOS <i></i> <b>04</b> MECÂNICOS</div>
-          <div class="loading" id="loading"><span></span><b>Preparando ambiente 3D…</b></div>
-        </div>
-      </div>
-      <aside class="detail-panel" aria-live="polite">
-        <div class="facility-controls">
-          <label for="stationSelect">Local de trabalho</label>
-          <select id="stationSelect"><option value="">Visão geral</option></select>
-          <div class="tour-controls" aria-label="Passeio pelas vistas">
-            <button class="icon-action" id="tourToggle" type="button">Pausar passeio</button>
-            <button class="icon-action" id="nextView" type="button">Próxima vista</button>
-            <small id="tourPosition" aria-live="off"></small>
-          </div>
-          <button class="icon-action" id="roofToggle" type="button" aria-pressed="false">Mostrar cobertura</button>
-        </div>
-        <div class="detail-kicker"><span>DETALHE SELECIONADO</span><span class="detail-index" id="detailIndex">01</span></div>
-        <h2 id="assetName">Baia de manutenção</h2>
-        <p class="asset-description" id="assetDescription">Três frentes de serviço organizadas para inspeção, diagnóstico e manutenção preventiva.</p>
-        <p class="scene-pending" id="stationPending" hidden></p>
-        <div class="divider"></div>
-        <div class="detail-label">EQUIPE NESTE PONTO</div>
-        <div class="mechanics-list" id="mechanicsList">
-          <div class="mechanic-row"><span class="mechanic-avatar">M</span><span><b>Equipe de diagnóstico</b><small>Verificação inicial</small></span><i></i></div>
-          <div class="mechanic-row"><span class="mechanic-avatar mint">M</span><span><b>Equipe de manutenção</b><small>Inspeção de componentes</small></span><i class="working"></i></div>
-        </div>
-        <div class="detail-note"><span>↳</span><p>Selecione uma área, veículo ou profissional na cena para ver os detalhes.</p></div>
-        <div class="scene-legend"><span><i class="legend-working"></i>Em serviço</span><span><i class="legend-moving"></i>Em deslocamento</span></div>
-      </aside>
-    </section>
-    <section id="sectorFlow" class="sector-flow" aria-label="Etapas do fluxo de trabalho" hidden></section>
-    <section class="operations-guide" aria-labelledby="operations-title">
-      <header>
-        <p class="kicker">COMO O CLIENTE USARIA ESTA VISÃO</p>
-        <h2 id="operations-title" data-operations="title"></h2>
-        <p data-operations="intro"></p>
-      </header>
-      <div class="operations-grid">
-        <article><h3>Uma decisão no dia a dia</h3><p data-operations="example"></p></article>
-        <article><h3>Onde a IA ajudaria</h3><p data-operations="ai"></p></article>
-        <article><h3>O que o cliente pode medir</h3><p data-operations="metrics"></p></article>
-        <article><h3>Dados que alimentariam a visão</h3><p data-operations="inputs"></p></article>
-      </div>
-      <p class="operations-caption">Cenário ilustrativo. A prévia usa dados simulados e apresenta os indicadores que o cliente poderia acompanhar em uma implantação.</p>
-    </section>
-    <p class="demo-footnote">Demonstração visual com equipes, tarefas, deslocamentos e pendências simulados.</p>
-    <p class="demo-footnote">Modelos: <a href="assets/ambientes-3d/flight-credits.md">Flightradar24 / FlightGear</a>, <a href="assets/ambientes-3d/car-credits.md">artistas dos veículos e OBD Car Models</a>.</p>
-  </main>
-</body>
+<body><a href="ferramentas.html#central">Abrir a Central de Engenharia</a></body>
 </html>
