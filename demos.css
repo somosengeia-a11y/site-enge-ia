@@ -9,3 +9,4 @@
 .commercial-demo-grid .commercial-demo-copy{min-width:0}
 .commercial-demo-grid .commercial-gain{margin-top:13px}
 @media(max-width:850px){.commercial-demo-grid .commercial-card{grid-template-columns:minmax(0,1fr);gap:13px}}
+.service-scene iframe{width:100%;height:auto;aspect-ratio:16/10;display:block;border:0;border-radius:9px;background:#101a27}@media(max-width:500px){.service-scene iframe{aspect-ratio:4/3}}

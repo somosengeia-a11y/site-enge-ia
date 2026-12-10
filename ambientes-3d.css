@@ -22,3 +22,17 @@ button.mechanic-row:not([aria-pressed=true]):not(:hover){background:transparent;
 .tour-controls{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.tour-controls small{flex-basis:100%;color:#b9ccdc;font-size:11px}.facility-controls .tour-controls .icon-action{font-size:11px;padding:0 7px}
 
 }
+.scene-preview,.scene-preview body{height:100%;overflow:hidden;background:#101a27}
+.scene-preview .site-header,.scene-preview .site-footer,.scene-preview main>section:not(.engineering-demo){display:none!important}
+.scene-preview .engineering-demo{padding:0!important;background:#101a27!important}
+.scene-preview .page-shell{padding:0;max-width:none}
+.scene-preview .intro{position:absolute;inset:10px 10px auto;z-index:5;padding:0!important;pointer-events:none}
+.scene-preview .intro .kicker,.scene-preview .intro-line>div:first-child,.scene-preview .scene-tab:not(#shopTab):not(#hangarTab){display:none}
+.scene-preview .intro-line{display:block}
+.scene-preview .intro-line .controls{justify-content:flex-start;width:auto;max-width:none;pointer-events:auto}
+.scene-preview .scene-tab{flex:0 0 auto;min-height:32px;padding:0 10px;font-size:11px}
+.scene-preview .workspace{display:block}
+.scene-preview .scene-card{border:0;border-radius:0}
+.scene-preview .scene-head,.scene-preview .detail-panel,.scene-preview .operations-guide,.scene-preview .demo-footnote,.scene-preview #sectorFlow{display:none!important}
+.scene-preview .scene-view{height:100dvh;min-height:0;max-height:none}
+.scene-preview .scene-corner.top-left{display:none}
