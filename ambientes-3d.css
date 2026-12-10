@@ -36,3 +36,4 @@ button.mechanic-row:not([aria-pressed=true]):not(:hover){background:transparent;
 .scene-preview .scene-head,.scene-preview .detail-panel,.scene-preview .operations-guide,.scene-preview .demo-footnote,.scene-preview #sectorFlow{display:none!important}
 .scene-preview .scene-view{height:100dvh;min-height:0;max-height:none}
 .scene-preview .scene-corner.top-left{display:none}
+.scene-preview #tourToggle{width:auto;min-height:32px;padding:0 9px;font-size:11px}.scene-preview .intro-line .controls{flex-wrap:wrap}

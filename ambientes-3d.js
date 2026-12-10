@@ -831,7 +831,11 @@ document.querySelector('#motionToggle').addEventListener('click', event => {
 });
 
 const requestedSector = new URLSearchParams(location.search).get('setor');
-setEnvironment(Object.hasOwn(sectors, requestedSector) || requestedSector === 'hangar' ? requestedSector : 'shop');
+const previewMode = document.documentElement.classList.contains('scene-preview');
+if (previewMode) document.querySelector('.intro-line .controls').append(document.querySelector('#tourToggle'));
+setEnvironment(Object.hasOwn(sectors, requestedSector) || requestedSector === 'hangar' ? requestedSector : 'shop', {
+  startTour: previewMode || !reducedMotion.matches
+});
 canvas.addEventListener('webglcontextlost', event => {
   event.preventDefault();
   loading.querySelector('b').textContent = 'Reconectando a cena 3D…';
