@@ -1,0 +1,6 @@
+.service-video{margin:0 0 14px;width:100%;min-width:0}
+.service-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0b1929;border-radius:9px;object-fit:contain}
+.service-video figcaption{color:#52647a;font-size:12px;line-height:1.42;margin-top:7px}
+.service-video-section{width:min(960px,calc(100% - 40px));margin:32px auto 26px}
+.service-video-section h2{color:#11223a;font-size:clamp(23px,4vw,34px);margin:0 0 13px}
+.commercial-card .service-video{margin-top:3px}
