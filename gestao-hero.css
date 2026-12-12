@@ -11,3 +11,14 @@
 .gestao-hero-demo .gestao-demo-link:focus-visible{outline:2px solid #c4d8ff;outline-offset:4px}
 @media(max-width:800px){.gestao-hero-layout{grid-template-columns:1fr}.gestao-hero-demo{width:100%;max-width:590px;justify-self:center}}
 @media(max-width:500px){.gestao-hero-demo iframe{aspect-ratio:4/3}}
+.gestao-central-section{background:#f4f7fb;padding:clamp(50px,6vw,85px) 24px}
+.gestao-central-inner{max-width:1160px;margin:auto}
+.gestao-central-heading{max-width:780px;margin-bottom:25px}
+.gestao-central-heading>p:first-child{font-size:11px;letter-spacing:.14em;font-weight:700;color:#4b6eb3}
+.gestao-central-heading h2{font-size:clamp(28px,4vw,42px);line-height:1.1;letter-spacing:-.035em;margin:10px 0 14px;color:#142b4c}
+.gestao-central-heading p{color:#536985;line-height:1.6}
+.gestao-central-inner>iframe{display:block;width:100%;height:1150px;border:1px solid #33465a;border-radius:14px;background:#101a27;box-shadow:0 18px 45px #112a481a}
+.gestao-central-inner>a{display:inline-block;margin-top:18px;color:#2459bd;font-size:14px;font-weight:700;text-decoration:none}
+.gestao-central-inner>a:hover{text-decoration:underline}
+.gestao-central-note{font-size:12px;color:#667b90;margin-top:10px}
+@media(max-width:680px){.gestao-central-section{padding-inline:16px}.gestao-central-inner>iframe{height:1500px}}
