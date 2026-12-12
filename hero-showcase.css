@@ -1,8 +1,9 @@
-.commercial-home .commercial-hero{align-items:flex-start;padding:clamp(110px,13vh,140px) 4% 42px}
-.commercial-home .commercial-hero .hero-inner{width:min(1280px,100%);margin:0 auto}
-.commercial-home .commercial-hero h1{margin:10px 0 14px}
-.commercial-home .commercial-hero .hero-copy{margin:0 auto}
-.commercial-home .commercial-hero .actions{margin-top:18px;justify-content:center}
+.commercial-home .commercial-hero{align-items:flex-start;padding:clamp(105px,12vh,132px) 2% 42px}
+.commercial-home .commercial-hero .hero-inner{width:min(1500px,100%);margin:0 auto}
+.commercial-home .commercial-hero h1{font-size:clamp(35px,5.85vw,68px);margin:8px 0 12px}
+.commercial-home .commercial-hero .hero-copy{font-size:clamp(15px,1.8vw,17px);margin:0 auto}
+.commercial-home .commercial-hero .actions{margin-top:16px;justify-content:center}
+.commercial-home .commercial-hero .actions .button{padding:14px 20px}
 .hero-showcase{width:100%;margin-top:clamp(28px,4vh,44px);text-align:left}
 .hero-showcase-intro{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:0 0 13px}
 .hero-showcase-intro>div:first-child>span{color:#a9c5ff;font-size:10px;font-weight:700;letter-spacing:.15em}
@@ -19,8 +20,8 @@
 .hero-window-state{margin-left:auto;color:#a8c4ff;font-size:9px}
 .hero-window video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#14253d}
 .hero-window-caption{padding:11px 12px 12px;display:grid;gap:3px}
-.hero-window-caption strong{font-size:13px;line-height:1.25;color:#fff}
-.hero-window-caption span{font-size:11px;line-height:1.3;color:#acc0dd}
+.hero-window-caption strong{font-size:14px;line-height:1.25;color:#fff}
+.hero-window-caption span{font-size:12px;line-height:1.3;color:#acc0dd}
 .hero-window-caption b{color:#a9caff}
 @media(max-width:900px){.hero-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.commercial-home .commercial-hero{padding-top:112px}.hero-showcase{margin-top:30px}}
 @media(max-width:500px){.commercial-home .commercial-hero{padding:105px 16px 38px}.hero-showcase-intro{align-items:flex-start;flex-direction:column;gap:10px}.hero-showcase-tools{width:100%;justify-content:space-between;gap:8px}.hero-showcase-grid{gap:9px}.hero-window-bar{padding:8px;font-size:8px}.hero-window-caption{padding:9px}.hero-window-caption strong{font-size:12px}.hero-window-caption span{font-size:10px}}
