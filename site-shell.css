@@ -4,11 +4,14 @@ body:has(>main#inicio)>.site-header{position:absolute;background:transparent}
 .site-header .brand,.site-footer .brand{display:flex;flex:none;align-items:center;text-decoration:none}
 .site-header .brand-image,.site-footer .brand-image{display:block;width:190px;aspect-ratio:1170/250;overflow:visible;mix-blend-mode:normal}
 .site-header .brand-image img,.site-footer .brand-image img{display:block;position:static;width:100%;height:auto;max-width:100%;max-height:none;transform:none;filter:none}
-.site-header nav{display:flex;align-items:center;justify-content:center;gap:clamp(13px,2.4vw,35px)}
-.site-header nav a{display:block;color:#fff;text-decoration:none;font-size:10px;line-height:1.3;letter-spacing:1.4px;text-transform:uppercase;white-space:nowrap;font-weight:600}
+.site-header nav{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:clamp(13px,2.4vw,35px)}
+.site-header nav a{display:block;color:#fff;text-decoration:none;font-size:12px;line-height:1.3;letter-spacing:1.2px;text-transform:uppercase;white-space:nowrap;font-weight:600}
 .site-header nav a:hover,.site-header nav a[aria-current=page]{color:#a6c4ff}
-.site-header .nav-button{display:inline-flex;align-items:center;justify-content:center;gap:20px;flex:none;padding:15px 19px;background:transparent;border:1px solid #ffffff80;border-radius:0;color:#fff;text-transform:uppercase;letter-spacing:1px;font-size:10px;font-weight:700;text-decoration:none;white-space:nowrap}
-.site-header .nav-button:hover{background:#ffffff12}
+.site-header .header-social{display:flex;align-items:center;gap:13px;flex:none}
+.site-header .header-social-link{width:32px;height:36px;display:flex;align-items:center;justify-content:center;padding:2px;color:#dce9ff;text-decoration:none;transition:opacity .18s ease,transform .18s ease}
+.site-header .header-social-link:hover{opacity:.78;transform:translateY(-1px)}
+.site-header .header-social-link img,.site-header .header-social-link svg{display:block;width:25px;height:25px;object-fit:contain}
+.site-header .header-social-link:focus-visible{outline:2px solid #a6c4ff;outline-offset:3px}
 .site-header .menu-toggle{display:none}
 .site-header .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .site-footer{display:flex;align-items:center;justify-content:space-between;gap:15px;background:#07111f;border-top:1px solid #ffffff22;padding:30px 6%}
@@ -21,12 +24,13 @@ body:has(>main#inicio)>.site-header{position:absolute;background:transparent}
 @media(max-width:1050px){
   .site-header{height:72px;padding:0 20px;gap:10px}
   .site-header .brand-image,.site-footer .brand-image{width:150px}
-  .site-header .menu-toggle{display:flex;order:1;margin-left:auto;flex:none;width:42px;height:42px;background:transparent;border:1px solid #ffffff80;align-items:center;justify-content:center;flex-direction:column;gap:6px}
+  .site-header .menu-toggle{display:flex;order:2;margin-left:0;flex:none;width:42px;height:42px;background:transparent;border:1px solid #ffffff80;align-items:center;justify-content:center;flex-direction:column;gap:6px}
   .site-header .menu-toggle span:not(.sr-only){width:17px;height:1px;background:#fff}
-  .site-header .nav-button{order:2;gap:8px;font-size:9px;padding:12px 10px}
-  .site-header nav{display:none;position:absolute;top:100%;inset-inline:0;background:#07111f;flex-direction:column;align-items:stretch;gap:0;padding:12px 20px 22px}
+  .site-header .header-social{order:1;gap:9px;margin-left:auto}
+  .site-header .header-social-link{width:29px;height:33px}
+    .site-header nav{display:none;position:absolute;top:100%;left:0;transform:none;inset-inline:0;background:#07111f;flex-direction:column;align-items:stretch;gap:0;padding:12px 20px 22px}
   .site-header nav.is-open{display:flex}
   .site-header nav a{padding:14px 0;border-bottom:1px solid #ffffff22}
 }
-@media(max-width:420px){.site-header{padding-inline:13px}.site-header .brand-image{width:126px}.site-header .nav-button{font-size:8px;padding-inline:8px}.site-footer p{display:none}}
+@media(max-width:420px){.site-header{padding-inline:13px;gap:7px}.site-header .brand-image{width:116px}.site-header .header-social{gap:6px}.site-header .header-social-link{width:26px;height:30px}.site-header .header-social-link img,.site-header .header-social-link svg{width:23px;height:23px}.site-footer p{display:none}}
 .tools-page .engineering-demo{--line:#293b4d;--panel:#111e2d;scroll-margin-top:82px}

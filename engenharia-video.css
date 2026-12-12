@@ -1,0 +1,26 @@
+.engineering-intro-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr);gap:clamp(32px,6vw,80px);align-items:center}
+.engineering-intro-copy{min-width:0}
+.engineering-intro-actions{display:flex;flex-wrap:wrap;gap:10px}
+.engineering-intro-actions .commercial-link{margin-top:10px}
+.engineering-intro-figure{margin:0;text-align:center;justify-self:center;width:min(100%,340px)}
+.engineering-intro-figure video{display:block;width:100%;max-height:460px;aspect-ratio:368/464;object-fit:contain;background:#030b17;border-radius:8px}
+.engineering-intro-figure figcaption{margin-top:10px;color:#b9cbe7;font-size:12px;line-height:1.4}
+@media(max-width:760px){.engineering-intro-grid{grid-template-columns:1fr;gap:28px}.engineering-intro-figure{width:min(100%,300px)}}
+.topology-showcase{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(28px,4vw,54px)}
+.topology-panel{min-width:0;padding:clamp(20px,3vw,32px);border-radius:14px;background:#07142d;color:#e8f0ff;box-shadow:0 15px 35px #17274b19}
+.topology-panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.topology-panel-head>div>span,.topology-insight>span{display:block;color:#a6c5ff;font-size:10px;font-weight:700;letter-spacing:.1em}
+.topology-panel-head h4{margin:8px 0 0;color:#fff;font-size:21px;letter-spacing:-.02em}
+.topology-badge{flex:none;padding:6px 8px;border:1px solid #ffffff36;border-radius:4px;color:#b8c9e5;font-size:9px;letter-spacing:.06em}
+.topology-axis-label{margin:22px 0 0;color:#c4d4ec;font-size:12px;line-height:1.4}
+.topology-chart{display:block;width:100%;height:auto;overflow:visible;margin-top:4px}
+.topology-grid path{fill:none;stroke:#ffffff20;stroke-width:1}
+.topology-ticks,.topology-x-label{fill:#b8cae6;font-size:11px;font-family:Outfit,system-ui,sans-serif}
+.topology-limit{stroke:#f4c16f;stroke-width:1.4;stroke-dasharray:5 5}
+.topology-limit-text{fill:#f4c987;font-size:10px;font-family:Outfit,system-ui,sans-serif}
+.topology-line{fill:none;stroke:#80aaff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.topology-points circle{fill:#b9d1ff}.topology-points .topology-selected{fill:#fff;stroke:#6594ff;stroke-width:4}
+.topology-selected-label{fill:#e6f0ff;font-size:11px;font-weight:700;font-family:Outfit,system-ui,sans-serif}
+.topology-insight{margin-top:12px;padding:17px 18px;background:#ffffff0e;border-left:3px solid #80aaff;border-radius:4px}
+.topology-insight p{margin:8px 0 0;color:#d4e1f5;font-size:13px;line-height:1.6}.topology-insight strong{color:#fff}
+@media(max-width:800px){.topology-showcase{grid-template-columns:1fr}.topology-panel{padding:20px}}

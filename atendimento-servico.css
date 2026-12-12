@@ -1,0 +1,19 @@
+.chat-demos{padding:clamp(60px,7vw,90px) 24px;background:#f6f8fc;color:#11223a}
+.chat-demos-inner,.chat-principles-inner{width:min(1160px,100%);margin:0 auto}
+.chat-demos-heading{max-width:760px;margin:0 auto 38px;text-align:center}
+.chat-demos-heading>p,.chat-demo-label{display:block;margin:0 0 12px;color:#315aa7;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.chat-demos-heading h2,.chat-principles h2{margin:0 0 15px;font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.045em}
+.chat-demos-heading>span,.chat-principles-inner>div>p:not(.chat-demo-label){color:#536681;font-size:16px;line-height:1.65}
+.chat-demo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.chat-demo-card{display:flex;flex-direction:column;background:#fff;border:1px solid #dbe4f2;border-radius:12px;padding:24px;overflow:hidden}
+.chat-demo-card h3{margin:0 0 10px;color:#142b4b;font-size:21px;letter-spacing:-.02em}
+.chat-demo-card p{margin:0;color:#52647d;font-size:14px;line-height:1.55;min-height:67px}
+.chat-demo-card video{display:block;width:min(100%,260px);aspect-ratio:2/3;object-fit:contain;background:#efeae2;border-radius:12px;margin:22px auto 0}
+.chat-principles{padding:clamp(60px,7vw,90px) 24px;background:#fff;color:#11223a}
+.chat-principles-inner{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:start}
+.chat-principles-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.chat-principles-grid article{border-top:2px solid #abc2ec;padding-top:16px}
+.chat-principles-grid h3{margin:0 0 8px;color:#173760;font-size:17px}
+.chat-principles-grid p{margin:0;color:#536681;font-size:14px;line-height:1.6}
+@media(max-width:850px){.chat-demo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.chat-principles-inner{grid-template-columns:1fr}}
+@media(max-width:580px){.chat-demos,.chat-principles{padding:54px 18px}.chat-demo-grid,.chat-principles-grid{grid-template-columns:1fr}.chat-demo-card p{min-height:0}}
