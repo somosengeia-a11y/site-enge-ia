@@ -1,4 +1,5 @@
 .site-header,.site-footer{font-family:Outfit,system-ui,sans-serif;color:#fff;box-sizing:border-box}
+p{text-align:justify!important;hyphens:auto}
 .site-header{position:sticky;inset:0 0 auto;z-index:30;width:100%;height:82px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;gap:22px;background:#07111f;border-bottom:1px solid #ffffff2c}
 body:has(>main#inicio)>.site-header{position:absolute;background:transparent}
 .site-header .brand,.site-footer .brand{display:flex;flex:none;align-items:center;text-decoration:none}
