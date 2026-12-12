@@ -1,0 +1,24 @@
+.vision-solution{margin:54px 0;padding:clamp(26px,4vw,42px);background:#eaf1fb;border-radius:12px;color:#142b4b}
+.vision-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,60px);align-items:center}
+.vision-copy>span{color:#4c6fb9;font-size:10px;font-weight:700;letter-spacing:.12em}
+.vision-copy h3{margin:12px 0 16px;font-size:clamp(27px,3vw,38px);line-height:1.12;letter-spacing:-.035em}
+.vision-copy p{color:#526681;font-size:15px;line-height:1.7}
+.vision-panel{min-width:0;overflow:hidden;background:#0b1c35;border:1px solid #28456a;border-radius:10px;color:#e8f2ff;box-shadow:0 14px 32px #17274b18}
+.vision-panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid #ffffff20}
+.vision-panel-head strong{font-size:13px}.vision-panel-head span{font-size:9px;color:#aac4ed;letter-spacing:.08em;text-align:right}
+.vision-panel-body{padding:20px}
+.vision-source{display:flex;align-items:center;gap:13px;padding:13px;background:#ffffff0b;border:1px solid #ffffff1c;border-radius:7px}
+.vision-source svg{flex:none;width:28px;height:28px;stroke:#9bc0ff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.vision-source strong{display:block;font-size:13px}.vision-source small{display:block;margin-top:4px;color:#aebfda;font-size:11px}
+.vision-arrow{padding:8px 0;text-align:center;color:#86b0ff;font-size:19px}
+.vision-result{padding:15px;border-left:3px solid #8ab5ff;background:#ffffff0d;border-radius:4px}
+.vision-result>span{color:#a8c8ff;font-size:10px;font-weight:700;letter-spacing:.08em}
+.vision-result p{margin:9px 0;color:#e2edfc;font-size:13px;line-height:1.55}
+.vision-result small{color:#b2c5df;font-size:11px;line-height:1.5}
+.vision-use-cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:30px}
+.vision-use-cases article{padding:19px;background:#fff;border:1px solid #dbe5f2;border-radius:8px}
+.vision-use-cases h4{margin:0 0 9px;color:#18385e;font-size:16px;line-height:1.25}.vision-use-cases p{margin:0;color:#526681;font-size:13px;line-height:1.6}
+.vision-note{margin:20px 0 0;color:#5b6f8a;font-size:12px;line-height:1.6}
+.vision-example-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:800px){.vision-intro{grid-template-columns:1fr}.vision-use-cases{grid-template-columns:1fr}}
+@media(max-width:520px){.vision-example-grid{grid-template-columns:1fr}}
