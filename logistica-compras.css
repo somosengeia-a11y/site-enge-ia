@@ -1,0 +1,24 @@
+.logistica-compra-flow{background:#f3f7fc;padding:clamp(55px,7vw,88px) 24px}
+.logistica-compra-inner,.logistica-rota-inner{max-width:1160px;margin:auto}
+.logistica-compra-heading{max-width:820px}
+.logistica-compra-heading>p:first-child,.logistica-rota-copy>p:first-child{font-size:11px;font-weight:700;letter-spacing:.14em;color:#426ab2}
+.logistica-compra-heading h2,.logistica-rota-copy h2{font-size:clamp(28px,4vw,42px);line-height:1.1;letter-spacing:-.035em;color:#122b4a;margin:12px 0 16px}
+.logistica-compra-heading>p:last-child,.logistica-rota-copy>p:last-child{font-size:16px;line-height:1.65;color:#526982;margin:0}
+.logistica-compra-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;padding:0;margin:30px 0 20px;list-style:none}
+.logistica-compra-steps li{background:#fff;border:1px solid #dce6f3;border-radius:12px;padding:20px;min-width:0}
+.logistica-compra-steps span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#e7efff;color:#295bc0;font-size:12px;font-weight:700}
+.logistica-compra-steps h3{font-size:17px;color:#17395f;margin:17px 0 8px}
+.logistica-compra-steps p{font-size:14px;line-height:1.55;color:#536b84;margin:0}
+.logistica-compra-benefit{border-left:4px solid #4a78d2;background:#e5eefc;padding:18px 22px;color:#173e6c;border-radius:0 9px 9px 0}
+.logistica-compra-benefit p{font-size:14px;line-height:1.6;color:#3f6084;margin:7px 0 0}
+.logistica-compra-note{font-size:12px;color:#687f98;margin:14px 0 0;line-height:1.5}
+.logistica-rota-tool{padding:clamp(55px,7vw,88px) 24px;background:#fff}
+.logistica-rota-inner{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,70px);align-items:center}
+.logistica-rota-demo{margin:0;min-width:0;padding:16px;border:1px solid #dae5f4;border-radius:14px;background:#102642;box-shadow:0 15px 40px #173a5c20}
+.logistica-rota-demo .logistica-hero-demo-heading{display:grid;gap:5px;margin-bottom:12px}
+.logistica-rota-demo .logistica-hero-demo-heading span{color:#a9c4ff;font-size:10px;font-weight:700;letter-spacing:.14em}
+.logistica-rota-demo .logistica-hero-demo-heading strong{font-size:16px;color:#fff}
+.logistica-rota-demo video{width:100%;display:block;aspect-ratio:16/9;background:#0b1929;border-radius:8px}
+.logistica-rota-demo figcaption{font-size:12px;line-height:1.5;color:#c6d5e9;margin-top:10px}
+@media(max-width:850px){.logistica-compra-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.logistica-rota-inner{grid-template-columns:1fr}}
+@media(max-width:500px){.logistica-compra-flow,.logistica-rota-tool{padding-inline:16px}.logistica-compra-steps{grid-template-columns:1fr}}
