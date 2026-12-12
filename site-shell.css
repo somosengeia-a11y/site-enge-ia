@@ -17,6 +17,14 @@ body:has(>main#inicio)>.site-header{position:absolute;background:transparent}
 .site-header .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .site-footer{display:flex;align-items:center;justify-content:space-between;gap:15px;background:#07111f;border-top:1px solid #ffffff22;padding:30px 6%}
 .site-footer p,.site-footer>span{margin:0;color:#9fb1ca;font-size:11px}
+.site-footer .footer-privacy{display:inline-flex;align-items:center;gap:11px;padding:12px 15px;border:1px solid #8caeff65;border-radius:8px;background:#a6c4ff0d;color:#e5eeff;text-decoration:none;transition:background .2s,border-color .2s}
+.site-footer .footer-privacy:hover{background:#a6c4ff1c;border-color:#a6c4ff}
+.site-footer .footer-privacy:focus-visible{outline:2px solid #a6c4ff;outline-offset:3px}
+.site-footer .footer-privacy svg{display:block;flex:none;width:23px;height:23px;fill:none;stroke:#9cbdff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.site-footer .footer-privacy span{display:flex;flex-direction:column;gap:3px;color:inherit;font-size:inherit}
+.site-footer .footer-privacy strong{font-size:12px;line-height:1.2}.site-footer .footer-privacy small{color:#9fb1ca;font-size:10px;line-height:1.2}
+@media(max-width:760px){.site-footer{flex-wrap:wrap}.site-footer .footer-privacy{margin-left:auto}}
+@media(max-width:420px){.site-footer .footer-privacy{order:2;margin-left:0}.site-footer>span{order:3;margin-left:auto}}
 .shell>.site-header,.shell>.site-footer{width:auto;margin-inline:calc(50% - 50vw)}
 .tools-page .engineering-demo{background:#07111f;color:#edf3fa;padding:6px 0 14px}
 .tools-page .engineering-demo .intro{padding-top:28px}
