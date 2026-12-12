@@ -2,9 +2,11 @@ const menu = document.querySelector('.site-header .menu-toggle');
 const nav = document.querySelector('.site-header #main-navigation');
 
 if (menu && nav) {
+  const menuLabel = menu.querySelector('.sr-only');
   function setOpen(open) {
     menu.setAttribute('aria-expanded', String(open));
     nav.classList.toggle('is-open', open);
+    if (menuLabel) menuLabel.textContent = open ? 'Fechar menu' : 'Abrir menu';
   }
   menu.addEventListener('click', () => setOpen(menu.getAttribute('aria-expanded') !== 'true'));
   nav.addEventListener('click', event => {
