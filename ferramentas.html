@@ -11,12 +11,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="ferramentas.css?v=3">
-  <link rel="stylesheet" href="ambientes-3d.css?v=11">
+  <link rel="stylesheet" href="ambientes-3d.css?v=12">
   <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
-  <script type="module" src="ambientes-3d.js?v=11"></script>
+  <script type="module" src="ambientes-3d.js?v=12"></script>
 <link rel="stylesheet" href="site-shell.css?v=1"><script defer src="site-shell.js?v=1"></script><script>if(new URLSearchParams(location.search).get("modo")==="vitrine")document.documentElement.classList.add("scene-preview");</script></head>
 <body class="tools-page">
-  <header class="site-header"><a class="brand" href="index.html#inicio" aria-label="Enge IA, início"><span class="brand-image"><img src="engeia-logo.svg?v=41" alt="Enge IA"></span></a><nav id="main-navigation" aria-label="Menu principal"><a href="servicos.html">Serviços</a><a href="ferramentas.html" aria-current="page">Ferramentas</a><a href="index.html#equipe">Equipe</a></nav><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span class="sr-only">Abrir menu</span></button><a class="nav-button" href="index.html#contato">Vamos conversar <span>↗</span></a></header>
+  <header class="site-header"><a class="brand" href="index.html#inicio" aria-label="Enge IA, início"><span class="brand-image"><img src="engeia-logo.svg?v=41" alt="Enge IA"></span></a><nav id="main-navigation" aria-label="Menu principal"><a href="servicos.html">Serviços</a><a href="ferramentas.html" aria-current="page">Ferramentas</a><a href="index.html#solucoes">Demonstrações</a><a href="index.html#equipe">Equipe</a></nav><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span class="sr-only">Abrir menu</span></button><a class="nav-button" href="index.html#contato">Vamos conversar <span>↗</span></a></header>
 
   <main>
     <section class="engineering-demo" id="central" aria-labelledby="central-heading"><div class="page-shell">
@@ -41,7 +41,7 @@
           <div class="scene-actions"><span class="active-state"><i></i><span id="sceneActivity">OPERAÇÃO EM ANDAMENTO</span></span><button class="icon-action" id="motionToggle" type="button" aria-pressed="true">Ⅱ <span>Pausar equipe</span></button><button class="icon-action" id="resetView" type="button" aria-label="Restaurar enquadramento">⤢</button></div>
         </div>
         <div class="scene-view" id="sceneView">
-          <canvas id="world" aria-label="Cena 3D interativa de uma oficina mecânica. Arraste para girar, use a roda para aproximar e clique em um veículo para ver sua equipe."></canvas>
+          <span id="previewSceneLabel" class="preview-scene-label" hidden></span><canvas id="world" aria-label="Cena 3D interativa de uma oficina mecânica. Arraste para girar, use a roda para aproximar e clique em um veículo para ver sua equipe."></canvas>
           <div class="scene-corner top-left"><span class="corner-mark">✳</span><span id="environmentLabel">CENTRO DE MANUTENÇÃO · SETOR A</span></div>
           <div class="scene-corner bottom-left"><span>ARRASTE PARA GIRAR</span><i></i><span>RODA PARA ZOOM</span></div>
           <div class="scene-stats" id="sceneStats" aria-live="polite"><b>03</b> VEÍCULOS <i></i> <b>04</b> MECÂNICOS</div>

@@ -648,7 +648,7 @@ function clearWorld() {
 }
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const tour = { running: !reducedMotion.matches, index: 0, nextAt: 0, transition: null };
+const tour = { running: !reducedMotion.matches, index: 0, nextStation: 1, nextAt: 0, transition: null };
 const overviewDuration = 4500;
 const stationDuration = 10000;
 
@@ -660,7 +660,7 @@ function updateTour() {
 }
 
 function scheduleTour() {
-  tour.nextAt = performance.now() + (tour.index === 0 ? overviewDuration : stationDuration);
+  tour.nextAt = performance.now() + (tour.index === 0 ? overviewDuration : previewMode ? 7000 : stationDuration);
   updateTour();
 }
 
@@ -672,14 +672,20 @@ function pauseTour() {
 
 function nextTourView() {
   const entries = currentFacility.entries;
-  tour.index = (tour.index + 1) % (entries.length + 1);
-  frameStation(entries[tour.index - 1], null, true);
+  if (previewMode) {
+    const entry = tour.index === 0 ? entries[tour.nextStation - 1] : undefined;
+    frameStation(entry, null, true);
+  } else {
+    const nextIndex = (tour.index + 1) % (entries.length + 1);
+    frameStation(entries[nextIndex - 1], null, true);
+  }
   scheduleTour();
 }
 function setEnvironment(key, { startTour = !reducedMotion.matches } = {}) {
   sceneKey = key;
   tour.running = startTour;
   tour.index = 0;
+  tour.nextStation = 1;
   tour.transition = null;
   showOperationsGuide(key);
   clearWorld();
@@ -724,6 +730,7 @@ function setEnvironment(key, { startTour = !reducedMotion.matches } = {}) {
     button.setAttribute('aria-pressed', String(active));
   }
   setDetails(data.info);
+  if (previewMode) document.querySelector('#previewSceneLabel').textContent = 'Visão geral';
   const accessibleDescription = sector ? data.name + ' em 3D com ' + data.itemCount + ' áreas, equipamentos e profissionais.' : key === 'shop'
     ? 'Cena 3D da oficina mecânica com dez carros, equipamentos e mecânicos em cada baia.'
     : 'Cena 3D do hangar com dez aeronaves e equipes de mecânicos em cada aeronave.';
@@ -782,6 +789,8 @@ function frameStation(entry, person, cinematic = false) {
     eye = [x + distance * .55, distance * .8, z + distance];
   }
   tour.index = entry ? data.entries.indexOf(entry) + 1 : 0;
+  if (entry) tour.nextStation = (tour.index % data.entries.length) + 1;
+  if (previewMode) document.querySelector('#previewSceneLabel').textContent = entry ? entry.name : 'Visão geral';
   if (cinematic && !reducedMotion.matches) {
     tour.transition = {
       started: performance.now(),
