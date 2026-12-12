@@ -1,8 +1,8 @@
 (() => {
-  const videos = document.querySelectorAll('.chat-demo-card video');
+  const videos = document.querySelectorAll('.chat-demo-card video, .atendimento-hero-demo video');
   if (!videos.length) return;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  if (reduced.matches) return;
+  if (reduced.matches) { videos.forEach(video => { video.removeAttribute('autoplay'); video.pause(); }); return; }
   const play = video => { video.muted = true; video.play().catch(() => {}); };
   const inView = new Set();
   const resume = new Set();

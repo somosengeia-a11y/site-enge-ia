@@ -18,3 +18,13 @@
 .chat-principles-grid p{margin:0;color:#536681;font-size:14px;line-height:1.6}
 @media(max-width:850px){.chat-demo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.chat-principles-inner{grid-template-columns:1fr}}
 @media(max-width:580px){.chat-demos,.chat-principles{padding:54px 18px}.chat-demo-grid,.chat-principles-grid{grid-template-columns:1fr}.chat-demo-card p{min-height:0}}
+
+.atendimento-hero-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,360px);align-items:center;gap:clamp(36px,6vw,88px)}
+.atendimento-hero-copy{min-width:0}
+.atendimento-hero-demo{margin:0;padding:18px;background:#ffffff0d;border:1px solid #ffffff36;border-radius:18px;box-shadow:0 22px 55px #020b1a55}
+.atendimento-hero-demo-heading{display:grid;gap:6px;margin-bottom:13px}
+.atendimento-hero-demo-heading span{color:#a9c4ff;font-size:10px;font-weight:700;letter-spacing:.13em}
+.atendimento-hero-demo-heading strong{color:#fff;font-size:15px;line-height:1.3}
+.atendimento-hero-demo video{display:block;width:min(100%,280px);aspect-ratio:3/5;object-fit:contain;margin:auto;background:#e9e3db;border:4px solid #1f3556;border-radius:12px}
+.atendimento-hero-demo figcaption{margin-top:12px;color:#c5d5ea;font-size:12px;line-height:1.5}
+@media(max-width:800px){.atendimento-hero-layout{grid-template-columns:1fr}.atendimento-hero-demo{width:min(100%,390px);justify-self:center}}
