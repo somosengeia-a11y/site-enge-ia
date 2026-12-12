@@ -36,6 +36,8 @@
 .services-areas-heading{max-width:700px;margin-bottom:32px}
 .services-visual-grid .commercial-card{padding:0;overflow:hidden;display:flex;align-items:stretch}
 .services-card-image{display:block;width:100%;height:190px;object-fit:cover}
+.services-privacy-visual{display:grid;place-items:center;height:190px;background:linear-gradient(135deg,#e9f1ff,#cfdef8)}
+.services-privacy-visual img{display:block;width:74px;height:74px;object-fit:contain}
 .services-card-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:24px}
 .services-card-copy h3{font-size:22px;letter-spacing:-.025em;margin:0 0 10px}
 .services-card-copy .commercial-gain{margin-top:auto}
