@@ -35,6 +35,11 @@
 .services-areas{padding-block:clamp(60px,7vw,90px)}
 .services-areas-heading{max-width:700px;margin-bottom:32px}
 .services-visual-grid .commercial-card{padding:0;overflow:hidden;display:flex;align-items:stretch}
+.services-visual-grid .commercial-card{position:relative;transition:box-shadow .2s,border-color .2s}
+.services-visual-grid .commercial-card:hover{border-color:#7294d7;box-shadow:0 8px 24px #183b751f}
+.services-visual-grid .commercial-card:focus-within{outline:3px solid #285bd6;outline-offset:3px}
+.services-visual-grid .services-card-copy>a::after{content:"";position:absolute;inset:0;z-index:1}
+.services-visual-grid .commercial-card:hover .services-card-copy>a{text-decoration:underline}
 .services-card-image{display:block;width:100%;height:190px;object-fit:cover}
 .services-privacy-visual{display:grid;place-items:center;height:190px;background:linear-gradient(135deg,#e9f1ff,#cfdef8)}
 .services-privacy-visual img{display:block;width:74px;height:74px;object-fit:contain}
