@@ -26,3 +26,32 @@
 @media(max-width:900px){.hero-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.commercial-home .commercial-hero{padding-top:112px}.hero-showcase{margin-top:30px}}
 @media(max-width:500px){.commercial-home .commercial-hero{padding:105px 16px 38px}.hero-showcase-intro{align-items:flex-start;flex-direction:column;gap:10px}.hero-showcase-tools{width:100%;justify-content:space-between;gap:8px}.hero-showcase-grid{gap:9px}.hero-window-bar{padding:8px;font-size:8px}.hero-window-caption{padding:9px}.hero-window-caption strong{font-size:12px}.hero-window-caption span{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.hero-window{transition:none}}
+
+.offer-summary-link {
+  display: inline-flex;
+  gap: .65rem;
+  align-items: center;
+  margin-top: 1.25rem;
+  color: #204b9d;
+  font-weight: 700;
+  text-underline-offset: .25em;
+}
+
+@media (max-width: 760px) {
+  .commercial-home .commercial-hero .actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+  }
+
+  .commercial-home .commercial-hero .actions .button {
+    width: auto;
+    min-height: 44px;
+    padding-inline: 13px;
+    font-size: 11px;
+  }
+}
+
+@media (pointer: coarse) {
+  .hero-showcase-toggle { min-height: 44px; }
+}
