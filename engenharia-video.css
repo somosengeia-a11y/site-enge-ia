@@ -143,3 +143,17 @@
 .mesh-matrix .ai-report-summary strong{font-size:13px;color:#84dfff}
 .mesh-matrix .ai-report-summary p{font-size:14px}
 @media(max-width:600px){.mesh-study .mesh-demo{margin-inline:-14px}.mesh-study .mesh-matrix :is(td,th){padding-inline:2px}.mesh-study .mesh-matrix{padding:10px}}
+
+#astra{margin:44px auto;scroll-margin-top:110px;color:#122e52}
+#astra header{display:block;position:static;background:none;padding:0;border:0;height:auto;text-align:left}
+#astra span{font:700 11px/1.6 system-ui;letter-spacing:.12em;color:#285ba2}
+#astra h2{font-size:clamp(26px,3vw,40px);letter-spacing:-.035em;margin:8px 0 24px;color:inherit}
+.astra-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.astra-grid article{display:flex;flex-direction:column;background:#f3f7fd;border:1px solid #d5e2f3;border-radius:16px;overflow:hidden}
+.astra-grid video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#071426}
+.astra-grid article>div{display:flex;flex-direction:column;flex:1;padding:clamp(16px,2vw,28px)}
+#astra h3{font-size:clamp(21px,2vw,27px);margin:8px 0;line-height:1.16;color:#122e52}
+#astra p{font-size:15px;line-height:1.65;text-align:justify;color:#415777;margin:6px 0 20px}
+#astra a{color:#2058a4;text-decoration:underline;text-underline-offset:4px;font-size:14px;font-weight:600;margin-top:auto}
+#astra footer{display:block;background:none;color:#536985;padding:16px 0;font-size:14px}
+@media(max-width:800px){.astra-grid{grid-template-columns:1fr}}
