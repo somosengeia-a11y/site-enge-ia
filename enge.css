@@ -56,3 +56,44 @@ body .time-preview h2{font-size:clamp(23px,2vw,32px);line-height:1.15;margin:10p
 @media(max-width:850px){body .services-catalog-hero .catalog-intro{grid-template-columns:1fr;gap:26px}}
 @media(max-width:500px){.time-preview{font-size:14px}}
 @media(min-width:901px){.commercial-home .hero-window-caption strong{font-size:16px}.commercial-home .hero-window-caption span{font-size:13px}}
+/* Exemplos de aplicação, escolha de serviço e contato */
+main .proof,main .buyer,main .value-band{width:min(1160px,90%);margin:clamp(42px,5vw,76px) auto;color:#112d52;text-align:left}
+main .proof>span,.value-band span{font:700 11px Outfit,system-ui;letter-spacing:.13em;color:#38619c}
+main .proof h2,main .buyer h2,main .value-band h2{margin:10px 0 26px;font-size:clamp(28px,3vw,41px);line-height:1.12;letter-spacing:-.035em;color:inherit}
+.proof>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.proof>div:has(:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}
+.proof article{padding:20px 0 0;border-top:2px solid #afc8e8}
+.proof article:nth-child(2){border-color:#3470c8}
+.proof article:last-child{border-color:#208575}
+main .proof h3{font-size:20px;margin:0 0 9px;line-height:1.2;color:#11335e}
+main :is(.proof,.buyer,.value-band) p{font-size:16px;line-height:1.6;color:#405776;margin:0;text-align:justify}
+main .value-band{display:grid;grid-template-columns:1fr 1fr;background:linear-gradient(115deg,#081c38,#123969);border-radius:20px;color:white;overflow:hidden}
+.value-band>div{padding:clamp(25px,3.3vw,48px);display:flex;flex-direction:column;align-items:flex-start}
+.value-band>div+div{border-left:1px solid #ffffff38}
+.value-band span{color:#a9d4ff}
+main .value-band h2{font-size:clamp(26px,2.7vw,36px);margin-bottom:15px}
+main .value-band p{color:#deebff;margin-bottom:24px}
+.value-band a{margin-top:auto;color:white;font-weight:600;text-underline-offset:6px}
+.buyer details{border-top:1px solid #c0d2e5;padding:18px 2px}
+.buyer summary,.finance summary{cursor:pointer;font-size:18px;font-weight:600}
+main .buyer p{max-width:80ch;margin:14px 0 4px}
+.finance{width:100%;margin-top:18px}
+.finance summary{margin-bottom:15px}
+.finance small{display:block;line-height:1.5}
+.impact output small{margin:10px 0 2px}
+.impact output b{font-size:20px;overflow-wrap:anywhere}
+body .impact a[hidden]{display:none}
+.send-options{display:flex;flex-wrap:wrap;gap:10px}
+.contact-form .send-options button{font-size:14px;letter-spacing:0;border-radius:8px;padding:14px 16px}
+.contact-form .send-options button:first-child{background:#116145}
+.contact-form .send-options button:last-child{background:transparent;color:#143766;border:1px solid #93add0}
+.contact-form small a{color:#184781;text-decoration:underline}
+.contact-form output{font-size:14px;color:#164778}
+@media(max-width:760px){
+  main .proof>div,main .proof>div:has(:nth-child(4)),main .value-band{grid-template-columns:1fr}
+  .value-band>div+div{border:0;border-top:1px solid #ffffff38}
+  .send-options button{flex:1 1 150px}
+}
+.finance summary{padding:14px;border-radius:9px;background:#d2e3fb;color:#173e76}
+.finance[open] summary{background:#133d75;color:#fff}
+#site{scroll-margin-top:104px}
