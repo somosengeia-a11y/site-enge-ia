@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none" stroke="#203d59" stroke-width="2" stroke-linejoin="round" font-family="Arial,sans-serif">
+ <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#dce6ef" stroke-width="1"/></pattern></defs>
+ <rect width="640" height="320" fill="#f5f9fc" stroke="none"/><rect width="640" height="320" fill="url(#grid)" stroke="none"/>
+ <path fill="#143656" stroke="none" d="M0 0H640V58H0Z"/><text x="25" y="38" font-size="24" font-weight="600" fill="white" stroke="none" text-anchor="start">Parafuso sextavado</text>
+<text x="614" y="37" font-size="19" font-weight="400" fill="#c2deff" stroke="none" text-anchor="end">M8 × 1,25</text>
+<path d="M92 115H144V245H92L84 236V124Z M84 148H144M84 212H144" fill="#d2e2f1" stroke-width="3"/>
+<path d="M144 140H536L544 148V212L536 220H144Z" fill="#f9fcff" stroke-width="3"/>
+<path d="M314 140L326 148H544 M314 220L326 212H544 M326 140V220" />
+<path d="M328 140l6 8M328 212l6 8" />
+<path d="M341 140l6 8M341 212l6 8" />
+<path d="M354 140l6 8M354 212l6 8" />
+<path d="M367 140l6 8M367 212l6 8" />
+<path d="M380 140l6 8M380 212l6 8" />
+<path d="M393 140l6 8M393 212l6 8" />
+<path d="M406 140l6 8M406 212l6 8" />
+<path d="M419 140l6 8M419 212l6 8" />
+<path d="M432 140l6 8M432 212l6 8" />
+<path d="M445 140l6 8M445 212l6 8" />
+<path d="M458 140l6 8M458 212l6 8" />
+<path d="M471 140l6 8M471 212l6 8" />
+<path d="M484 140l6 8M484 212l6 8" />
+<path d="M497 140l6 8M497 212l6 8" />
+<path d="M510 140l6 8M510 212l6 8" />
+<path d="M523 140l6 8M523 212l6 8" />
+<path d="M52 180H581" stroke-dasharray="24 6 5 6" stroke="#547898"/>
+<path d="M144 251V291M544 225V291M144 279H544M554 140H601M554 220H601M589 140V220" stroke="#1963af"/>
+<path d="M144 279l14 -5v10Z M544 279l-14 -5v10Z M589 140l-5 14h10Z M589 220l-5 -14h10Z" fill="#1963af" stroke="none"/>
+<text x="344" y="269" font-size="25" font-weight="600" fill="#145aa1" stroke="none" text-anchor="middle">40 mm</text>
+<text x="380" y="109" font-size="22" font-weight="500" fill="#163a5d" stroke="none" text-anchor="start">Rosca parcial</text>
+<path d="M463 115l-17 26" stroke="#1963af"/>
+<g transform="translate(581 180) rotate(-90)"><text x="0" y="0" font-size="23" font-weight="600" fill="#145aa1" stroke="none" text-anchor="middle">Ø8</text>
+</g></svg>

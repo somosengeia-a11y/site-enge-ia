@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none" stroke="#203d59" stroke-width="2" stroke-linejoin="round" font-family="Arial,sans-serif">
+ <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#dce6ef" stroke-width="1"/></pattern></defs>
+ <rect width="640" height="320" fill="#f5f9fc" stroke="none"/><rect width="640" height="320" fill="url(#grid)" stroke="none"/>
+ <path fill="#143656" stroke="none" d="M0 0H640V58H0Z"/><text x="25" y="38" font-size="24" font-weight="600" fill="white" stroke="none" text-anchor="start">Consulta de peças</text>
+<text x="614" y="37" font-size="19" font-weight="400" fill="#c2deff" stroke="none" text-anchor="end">EXEMPLO</text>
+<circle cx="44" cy="99" r="12" fill="none"/><path d="M53 108l10 10" />
+<text x="82" y="107" font-size="25" font-weight="500" fill="#163a5d" stroke="none" text-anchor="start">Rolamento  ·  furo de 20 mm</text>
+<path d="M20 133H620M20 184H620M20 241H620" stroke="#b8cde0"/>
+<text x="40" y="168" font-size="21" font-weight="500" fill="#4a6781" stroke="none" text-anchor="start">Série</text>
+<text x="214" y="168" font-size="21" font-weight="500" fill="#4a6781" stroke="none" text-anchor="start">Furo</text>
+<text x="366" y="168" font-size="21" font-weight="500" fill="#4a6781" stroke="none" text-anchor="start">Externo</text>
+<text x="496" y="168" font-size="21" font-weight="500" fill="#4a6781" stroke="none" text-anchor="start">Largura</text>
+<text x="40" y="221" font-size="23" font-weight="600" fill="#115f9e" stroke="none" text-anchor="start">6004</text>
+<text x="214" y="221" font-size="23" font-weight="400" fill="#193c5b" stroke="none" text-anchor="start">20 mm</text>
+<text x="366" y="221" font-size="23" font-weight="400" fill="#193c5b" stroke="none" text-anchor="start">42 mm</text>
+<text x="496" y="221" font-size="23" font-weight="400" fill="#193c5b" stroke="none" text-anchor="start">12 mm</text>
+<text x="40" y="279" font-size="23" font-weight="600" fill="#115f9e" stroke="none" text-anchor="start">6204</text>
+<text x="214" y="279" font-size="23" font-weight="400" fill="#193c5b" stroke="none" text-anchor="start">20 mm</text>
+<text x="366" y="279" font-size="23" font-weight="400" fill="#193c5b" stroke="none" text-anchor="start">47 mm</text>
+<text x="496" y="279" font-size="23" font-weight="400" fill="#193c5b" stroke="none" text-anchor="start">14 mm</text>
+</svg>

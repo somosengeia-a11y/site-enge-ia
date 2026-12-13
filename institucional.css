@@ -1,6 +1,7 @@
-body .parts-image{display:block;width:100%;aspect-ratio:2.04;background:url("assets/tools/componentes.webp") center/100% auto no-repeat;border-radius:10px;margin-bottom:18px}
-body .parts-generator{background-position:center 1%}
-body .parts-library{background-position:center 99%}
+body .parts-image{display:block;width:100%;aspect-ratio:2;background:center/contain no-repeat;border-radius:9px;margin-bottom:18px;border:1px solid #d7e3ee}
+body .parts-generator{background-image:url("assets/tools/parametros.svg")}
+body .parts-consultor{background-image:url("assets/tools/comparacao.svg")}
+body .parts-library{background-image:url("assets/tools/catalogo.svg")}
 body .tool-card-visual .parts-image{margin:0}
 body main .applications>h2,body main .engineering-apps h2{color:#112748;font:600 clamp(25px,2.6vw,35px)/1.2 Outfit,system-ui;letter-spacing:-.03em;margin:32px 0 16px}
 .engineering-apps{border-top:1px solid #d2deeb;margin-top:36px}
