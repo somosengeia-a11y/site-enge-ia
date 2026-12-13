@@ -129,3 +129,17 @@
   font-size: 13px;
   line-height: 1.55;
 }
+
+.mesh-study .mesh-demo{max-width:1120px;padding:0;overflow:hidden;box-shadow:0 18px 42px #0b254328}
+.mesh-demo figcaption{padding:16px 4%;text-align:justify}
+.mesh-matrix{background:linear-gradient(135deg,#10284a,#051022);font-variant-numeric:tabular-nums;box-shadow:0 14px 30px #0b25431c}
+.mesh-matrix label:not([hidden]){display:flex;align-items:center;justify-content:space-between;margin-top:18px;font-size:14px;color:#cadbf4}
+.mesh-matrix select{background:#142f50;color:#75defe;border:1px solid #447394;border-radius:6px;padding:6px 14px;font:inherit;cursor:pointer}
+.mesh-study .mesh-matrix :is(td,th){text-align:right;padding:11px 4px;font-size:clamp(11px,1vw,14px)}
+.mesh-matrix td:last-child{color:#67f3c4;font-weight:700}
+.mesh-matrix tr.review{background:#ffbb4517}
+.mesh-matrix tr.review td:last-child{color:#ffcb7a}
+.mesh-matrix small{display:block;margin-top:12px;color:#adc0d9;font-size:11px}
+.mesh-matrix .ai-report-summary strong{font-size:13px;color:#84dfff}
+.mesh-matrix .ai-report-summary p{font-size:14px}
+@media(max-width:600px){.mesh-study .mesh-demo{margin-inline:-14px}.mesh-study .mesh-matrix :is(td,th){padding-inline:2px}.mesh-study .mesh-matrix{padding:10px}}
