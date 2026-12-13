@@ -106,3 +106,26 @@
   .mesh-study .ai-report th { white-space: normal; }
   .mesh-study .ai-report-heading { flex-wrap: wrap; }
 }
+
+.mesh-demo {
+  margin: 28px auto 0;
+  max-width: 1000px;
+  padding: clamp(8px, 1.4vw, 15px);
+  border: 1px solid #29415e;
+  border-radius: 14px;
+  background: #101f34;
+}
+.mesh-demo video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  background: #091423;
+}
+.mesh-demo figcaption {
+  padding: 10px 5px 2px;
+  color: #d0dded;
+  font-size: 13px;
+  line-height: 1.55;
+}
