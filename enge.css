@@ -136,3 +136,5 @@ body main :is(.offer-summary,.paths,.contact,.team,.buyer,.sectors) :focus-visib
 .commercial-home .hero-showcase-toggle{white-space:nowrap}
 .commercial-home .hero-showcase-tools{flex-wrap:wrap}
 @media(max-width:360px){.commercial-home .hero-showcase-tools>span{display:none}}
+.commercial-home .service-paths{background:#f7f9fc;padding-top:clamp(20px,3vw,44px)}
+.commercial-home #paths-title{margin:0 max(5%,calc((100% - 1160px)/2)) 24px;color:var(--ink);font-size:clamp(26px,3vw,36px);line-height:1.15;letter-spacing:-.035em;text-align:left}
