@@ -11,12 +11,7 @@
     consultoria:'organizar um treinamento de IA para minha equipe'
   }));
   const area=areas.get(new URLSearchParams(location.search).get('area'));
-  let estimate='';
-  try {
-    if(location.hash==='#contato' && !area)estimate=sessionStorage.getItem('enge-estimativa')||'';
-    sessionStorage.removeItem('enge-estimativa');
-  }catch{}
-  if(!field.value)field.value=area?'Gostaria de '+area+'.\n\nMinha prioridade é ':estimate?estimate+'\n\nA atividade é ':'';
+  if(!field.value)field.value=area?'Gostaria de '+area+'.\n\nMinha prioridade é ':'';
   const status=form.querySelector('output');
   form.addEventListener('input',e=>{e.target.setCustomValidity('');status.textContent=''});
   form.addEventListener('submit',async e=>{
