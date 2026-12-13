@@ -12,9 +12,9 @@
   <title>IA para Engenharia | Ferramentas e Agentes | Enge IA</title>
   <link rel="icon" type="image/png" href="favicon-prumo.png">
   <link rel="stylesheet" href="ferramentas.css?v=3">
-  <link rel="stylesheet" href="ambientes-3d.css?v=13">
+  <link rel="stylesheet" href="ambientes-3d.css?v=15">
   <script type="importmap">{"imports":{"three":"./assets/vendor/three-0.170.0/build/three.module.min.js"}}</script>
-  <script type="module" src="ambientes-3d.js?v=14"></script>
+  <script type="module" src="ambientes-3d.js?v=15"></script>
 <link rel="stylesheet" href="site-shell.css?v=8"><script defer src="site-shell.js?v=3"></script><script src="ferramentas-page.js"></script></head>
 <body class="tools-page"><a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
   <header class="site-header"><a class="brand" href="index.html#inicio" aria-label="Enge IA, início"><span class="brand-image"><img src="engeia-logo.svg?v=41" alt="Enge IA"></span></a><nav id="main-navigation" aria-label="Menu principal"><a href="servicos.html">Serviços</a><a href="index.html#equipe">Equipe</a><a href="index.html#contato">Contato</a></nav><div class="header-social" aria-label="Contato rápido"><a class="header-social-link" href="https://www.linkedin.com/company/engeia/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn da Enge IA" title="LinkedIn da Enge IA"><img src="assets/contact-icons/linkedin.svg" alt=""></a><a class="header-social-link" href="https://wa.me/5511915025829?text=Ol%C3%A1%2C%20Enge%20IA!%20Gostaria%20de%20conversar%20sobre%20uma%20solu%C3%A7%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener noreferrer" aria-label="Conversar com a Enge IA pelo WhatsApp" title="WhatsApp da Enge IA"><img src="assets/contact-icons/whatsapp.svg" alt=""></a><a class="header-social-link" href="mailto:contato@somosengeia.com.br" aria-label="Enviar e-mail para a Enge IA" title="E-mail da Enge IA"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.75h17v12.5h-17z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4.1 6.25 7.9 6.3 7.9-6.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a></div><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span class="sr-only">Abrir menu</span></button></header>
@@ -46,7 +46,7 @@
           <div class="scene-corner top-left"><span class="corner-mark">✳</span><span id="environmentLabel">CENTRO DE MANUTENÇÃO · SETOR A</span></div>
           <div class="scene-corner bottom-left"><span>ARRASTE PARA GIRAR</span><i></i><span>RODA PARA ZOOM</span></div>
           <div class="scene-stats" id="sceneStats" aria-live="polite"><b>03</b> VEÍCULOS <i></i> <b>04</b> MECÂNICOS</div>
-          <div class="loading" id="loading"><span></span><b>Preparando ambiente 3D…</b></div>
+          <span id="modelProgress" hidden role="status"></span><div class="loading" id="loading"><span></span><b>Preparando ambiente 3D…</b></div>
         </div>
       </div>
       <aside class="detail-panel" aria-live="polite">

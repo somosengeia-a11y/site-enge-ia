@@ -42,3 +42,10 @@ button.mechanic-row:not([aria-pressed=true]):not(:hover){background:transparent;
 .scene-embedded,.scene-embedded body{margin:0;background:#101a27}
 .scene-embedded .engineering-demo{padding:0!important;background:#101a27!important}
 .scene-embedded .page-shell{max-width:none}
+#modelProgress{position:absolute;bottom:64px;left:12px;z-index:5;max-width:85%;background:#07182eee;color:#ecf6ff;font-size:13px;line-height:1.4;padding:7px 12px;border-radius:7px;pointer-events:none}
+.scene-embedded .intro{position:sticky;top:0;background:#101a27;z-index:6}
+.scene-embedded .intro-line .controls{scroll-margin-top:105px}
+.scene-embedded .scene-tab{scroll-margin-top:108px}
+.scene-embedded .intro-line>div:first-child,.scene-embedded .intro .kicker{display:none}
+.scene-embedded .intro-line .controls{width:100%;max-width:none;justify-content:flex-start}
+.scene-embedded .intro{padding:16px!important}

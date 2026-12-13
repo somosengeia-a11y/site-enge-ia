@@ -10,9 +10,24 @@ import { OrbitControls } from './assets/vendor/three-0.170.0/examples/jsm/contro
 const canvas = document.querySelector('#world');
 const loading = document.querySelector('#loading');
 const view = document.querySelector('#sceneView');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.8));
-renderer.shadowMap.enabled = true;
+const previewMode = document.documentElement.classList.contains('scene-preview');
+const embeddedMode = document.documentElement.classList.contains('scene-embedded');
+const compact = previewMode || matchMedia('(max-width: 700px)').matches;
+function createRenderer() {
+  try {
+    return new THREE.WebGLRenderer({canvas, antialias: true, alpha: false});
+  } catch (error) {
+    loading.querySelector('b').textContent = 'O navegador não conseguiu iniciar o 3D.';
+    const retry = document.createElement('button');
+    retry.textContent = 'Tentar novamente';
+    retry.onclick = () => location.reload();
+    loading.replaceChildren(loading.querySelector('b'),retry);
+    throw error;
+  }
+}
+const renderer = createRenderer();
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, compact ? 1 : 1.4));
+renderer.shadowMap.enabled = !compact;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -41,7 +56,7 @@ scene.add(new THREE.HemisphereLight('#cad9ed', '#475365', 2.0));
 const keyLight = new THREE.DirectionalLight('#fff1d7', 3.1);
 keyLight.position.set(-32, 74, 38);
 keyLight.castShadow = true;
-keyLight.shadow.mapSize.set(2048, 2048);
+keyLight.shadow.mapSize.set(1024, 1024);
 keyLight.shadow.camera.left = -53;
 keyLight.shadow.camera.right = 53;
 keyLight.shadow.camera.top = 53;
@@ -269,6 +284,15 @@ draco.setDecoderPath('assets/ambientes-3d/draco/');
 draco.setWorkerLimit(2);
 const loader = new GLTFLoader().setDRACOLoader(draco);
 const models = new Map();
+const progress = document.querySelector('#modelProgress');
+let pending = 0;
+let failed = 0;
+let redraw = true;
+function updateProgress() {
+  progress.hidden = !pending && !failed;
+  progress.textContent = pending ? 'Carregando modelos · ' + pending + (pending === 1 ? ' restante' : ' restantes') :
+    failed ? 'Modelo simplificado em ' + failed + ' posições. Selecione o ambiente para tentar de novo.' : '';
+}
 const planeFleet = [
   ['pa28', 'Piper PA-28 · monomotor', 8],
   ['ask21', 'ASK 21 · planador', 11],
@@ -294,6 +318,9 @@ const carFleet = [
   ['bmw-m3', 'BMW M3 E30 · cupê dos anos 80', 4.35]
 ];
 function installModel(vehicle, file, length, hangar, elevation) {
+  const owner = worldRoot;
+  pending++;
+  updateProgress();
   if (!models.has(file)) {
     models.set(file, loader.loadAsync('assets/ambientes-3d/' + file + '.glb')
       .then(result => result.scene).catch(error => {
@@ -303,7 +330,13 @@ function installModel(vehicle, file, length, hangar, elevation) {
       }));
   }
   models.get(file).then(source => {
-    if (!source || vehicle.parent !== worldRoot) return;
+    if (owner !== worldRoot || vehicle.parent !== worldRoot) return;
+    pending--;
+    if (!source) failed++;
+    updateProgress();
+    redraw = true;
+    if (!pending && tour.running) scheduleTour();
+    if (!source) return;
     const model = new THREE.Group();
     const instance = source.clone(true);
 
@@ -682,6 +715,9 @@ function nextTourView() {
   scheduleTour();
 }
 function setEnvironment(key, { startTour = !reducedMotion.matches } = {}) {
+  pending = failed = 0;
+  updateProgress();
+  redraw = true;
   sceneKey = key;
   tour.running = startTour;
   tour.index = 0;
@@ -742,6 +778,7 @@ function setEnvironment(key, { startTour = !reducedMotion.matches } = {}) {
 function resize() {
   const width = Math.max(1, canvas.clientWidth);
   const height = Math.max(1, canvas.clientHeight);
+  redraw = true;
   renderer.setSize(width, height, false);
   camera.aspect = width / height;
   camera.updateProjectionMatrix();
@@ -840,8 +877,6 @@ document.querySelector('#motionToggle').addEventListener('click', event => {
 });
 
 const requestedSector = new URLSearchParams(location.search).get('setor');
-const previewMode = document.documentElement.classList.contains('scene-preview');
-const embeddedMode = document.documentElement.classList.contains('scene-embedded');
 if (previewMode) document.querySelector('.intro-line .controls').append(document.querySelector('#tourToggle'));
 setEnvironment(Object.hasOwn(sectors, requestedSector) || requestedSector === 'hangar' ? requestedSector : 'shop', {
   startTour: previewMode || embeddedMode || !reducedMotion.matches
@@ -851,21 +886,36 @@ canvas.addEventListener('webglcontextlost', event => {
   loading.querySelector('b').textContent = 'Reconectando a cena 3D…';
   loading.classList.remove('hidden');
 });
-canvas.addEventListener('webglcontextrestored', () => loading.classList.add('hidden'));
-loading.classList.add('hidden');
+canvas.addEventListener('webglcontextrestored', () => { resize(); redraw = true; });
 
 const startTime = clock.getElapsedTime();
 let simulationTime = 0;
 let previousFrame = 0;
 let inView = true;
 if ('IntersectionObserver' in window) {
-  new IntersectionObserver(([entry]) => { inView = entry.isIntersecting; }).observe(canvas);
+  new IntersectionObserver(([entry]) => {
+    inView = entry.isIntersecting;
+    if (inView) {
+      redraw = true;
+      if (tour.running) scheduleTour();
+    }
+  }, { rootMargin: '220px 0px' }).observe(canvas);
 }
+let lastPaint = -Infinity;
+window.addEventListener('pageshow', resize);
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) {
+    resize();
+    if (tour.running) scheduleTour();
+  }
+});
 function animate() {
   requestAnimationFrame(animate);
-  if (!inView || document.hidden) return;
+  if (document.hidden || renderer.getContext().isContextLost()) return;
   const now = performance.now();
-  if (tour.running && now >= tour.nextAt) nextTourView();
+  if (!redraw && (!inView || now - lastPaint < (compact ? 32 : 16))) return;
+  lastPaint = now;
+  if (inView && !pending && tour.running && now >= tour.nextAt) nextTourView();
   if (tour.transition) {
     const move = tour.transition;
     const progress = Math.min((now - move.started) / 1050, 1);
@@ -903,5 +953,9 @@ function animate() {
   }
   controls.update();
   renderer.render(scene, camera);
+  if (redraw) {
+    loading.classList.add('hidden');
+    redraw = false;
+  }
 }
 animate();
