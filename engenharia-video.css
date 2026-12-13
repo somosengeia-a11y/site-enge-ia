@@ -1,11 +1,11 @@
-.engineering-intro-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr);gap:clamp(32px,6vw,80px);align-items:center}
+.engineering-intro-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(32px,6vw,80px);align-items:center}
 .engineering-intro-copy{min-width:0}
 .engineering-intro-actions{display:flex;flex-wrap:wrap;gap:10px}
 .engineering-intro-actions .commercial-link{margin-top:10px}
-.engineering-intro-figure{margin:0;text-align:center;justify-self:center;width:min(100%,340px)}
-.engineering-intro-figure video{display:block;width:100%;max-height:460px;aspect-ratio:368/464;object-fit:contain;background:#030b17;border-radius:8px}
+.engineering-intro-figure{margin:0;text-align:center;justify-self:center;width:100%}
+.engineering-intro-figure video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#030b17;border-radius:8px}
 .engineering-intro-figure figcaption{margin-top:10px;color:#b9cbe7;font-size:12px;line-height:1.4}
-@media(max-width:760px){.engineering-intro-grid{grid-template-columns:1fr;gap:28px}.engineering-intro-figure{width:min(100%,300px)}}
+@media(max-width:760px){.engineering-intro-grid{grid-template-columns:1fr;gap:28px}.engineering-intro-figure{width:min(100%,640px)}}
 .topology-showcase{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(28px,4vw,54px)}
 .topology-panel{min-width:0;padding:clamp(20px,3vw,32px);border-radius:14px;background:#07142d;color:#e8f0ff;box-shadow:0 15px 35px #17274b19}
 .topology-panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
