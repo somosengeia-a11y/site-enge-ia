@@ -6,7 +6,7 @@
     engenharia:'automatizar desenhos, simulações ou relatórios de engenharia',
     atendimento:'melhorar o atendimento pelo WhatsApp',
     processos:'automatizar etapas de um processo no ERP',
-    logistica:'planejar rotas de coleta e entrega',
+    logistica:'automatizar a reposição de estoque, as compras ou o planejamento de rotas',
     gestao:'acompanhar equipes e indicadores de produção',
     consultoria:'organizar um treinamento de IA para minha equipe'
   }));
