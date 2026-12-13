@@ -24,3 +24,8 @@
 @media(max-width:680px){.gestao-central-section{padding-inline:16px}.gestao-central-inner>iframe{height:1500px}}
 .gestao-central-inner>iframe{scroll-margin-top:100px}
 body:has(.gestao-central-section)>.site-header{position:relative}
+.gestao-ambientes:not(:empty){display:flex;flex-wrap:wrap;gap:8px;padding:12px 0;position:sticky;top:0;z-index:5;background:#f4f7fb}
+.gestao-ambientes button{cursor:pointer;border:1px solid #a9bed8;border-radius:8px;background:#fff;color:#153656;font:500 15px Outfit,system-ui,sans-serif;min-height:44px;padding:8px 16px}
+.gestao-ambientes button:hover{border-color:#1e579e}
+.gestao-ambientes button[aria-pressed=true]{background:#143d73;color:#fff;border-color:#143d73}
+@media(max-width:680px){.gestao-ambientes:not(:empty){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.gestao-ambientes button{font-size:13px;padding:5px 2px}}
