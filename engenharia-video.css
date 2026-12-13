@@ -157,3 +157,15 @@
 #astra a{color:#2058a4;text-decoration:underline;text-underline-offset:4px;font-size:14px;font-weight:600;margin-top:auto}
 #astra footer{display:block;background:none;color:#536985;padding:16px 0;font-size:14px}
 @media(max-width:800px){.astra-grid{grid-template-columns:1fr}}
+
+#astra .astra-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+#astra .astra-grid article:first-child,#astra #trajetoria .rally{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+#astra #trajetoria .rally{background:#071d32;padding:0}
+#trajetoria{scroll-margin-top:100px}
+#trajetoria canvas{display:block;width:100%;height:auto}
+@media(max-width:800px){
+  #astra .astra-grid article:first-child,#astra #trajetoria .rally{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:800px) and (orientation:landscape){
+  #astra #trajetoria .rally{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
