@@ -1,11 +1,11 @@
 import { buildSector } from './ambientes-3d-cenas.js';
 import { sectors } from './ambientes-3d-setores.js';
 import { showOperationsGuide } from './ambientes-3d-guia.js';
-import { DRACOLoader } from 'https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/DRACOLoader.js';
-import { RoomEnvironment } from 'https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/environments/RoomEnvironment.js';
-import { GLTFLoader } from 'https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js';
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
-import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js';
+import { DRACOLoader } from './assets/vendor/three-0.170.0/examples/jsm/loaders/DRACOLoader.js';
+import { RoomEnvironment } from './assets/vendor/three-0.170.0/examples/jsm/environments/RoomEnvironment.js';
+import { GLTFLoader } from './assets/vendor/three-0.170.0/examples/jsm/loaders/GLTFLoader.js';
+import * as THREE from './assets/vendor/three-0.170.0/build/three.module.min.js';
+import { OrbitControls } from './assets/vendor/three-0.170.0/examples/jsm/controls/OrbitControls.js';
 
 const canvas = document.querySelector('#world');
 const loading = document.querySelector('#loading');
@@ -857,10 +857,15 @@ loading.classList.add('hidden');
 const startTime = clock.getElapsedTime();
 let simulationTime = 0;
 let previousFrame = 0;
+let inView = true;
+if ('IntersectionObserver' in window) {
+  new IntersectionObserver(([entry]) => { inView = entry.isIntersecting; }).observe(canvas);
+}
 function animate() {
   requestAnimationFrame(animate);
+  if (!inView || document.hidden) return;
   const now = performance.now();
-  if (!document.hidden && tour.running && now >= tour.nextAt) nextTourView();
+  if (tour.running && now >= tour.nextAt) nextTourView();
   if (tour.transition) {
     const move = tour.transition;
     const progress = Math.min((now - move.started) / 1050, 1);

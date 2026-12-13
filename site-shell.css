@@ -45,3 +45,25 @@ body:has(>main#inicio)>.site-header{position:absolute;background:transparent}
 }
 @media(max-width:420px){.site-header{padding-inline:13px;gap:7px}.site-header .brand-image{width:116px}.site-header .header-social{gap:6px}.site-header .header-social-link{width:26px;height:30px}.site-header .header-social-link img,.site-header .header-social-link svg{width:23px;height:23px}.site-footer p{display:none}}
 .tools-page .engineering-demo{--line:#293b4d;--panel:#111e2d;scroll-margin-top:82px}
+@font-face{font-family:Outfit;src:url("assets/vendor/outfit/files/outfit-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --ink:#102746;--night:#07111f;--paper:#f5f9ff;--ice:#c5dcff;
+  --accent:#86b8ff;--line:rgb(195 218 255 / 30%);--curve:12px;
+  --text:Outfit,system-ui,sans-serif;
+}
+html,body{overflow-x:clip}
+:is(h1,h2,h3){min-width:0;overflow-wrap:break-word}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+::selection{background:var(--ice);color:var(--night)}
+.site-header nav a{font:500 16px/1.4 var(--text);text-transform:none;letter-spacing:0;padding-block:10px}
+.site-header nav a[aria-current=page]{text-decoration:underline;text-underline-offset:7px}
+.site-header .menu-toggle{border-radius:var(--curve)}
+.site-header:has(.is-open){background:var(--night)!important}
+@media(max-width:1050px){
+ .site-header nav a{padding:14px 4px}
+ .site-header .header-social-link{min-height:42px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:0s!important;scroll-behavior:auto!important}
+}

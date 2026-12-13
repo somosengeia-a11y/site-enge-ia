@@ -1,0 +1,1 @@
+const sceneMode=new URLSearchParams(location.search).get("modo");if(sceneMode==="vitrine")document.documentElement.classList.add("scene-preview");if(sceneMode==="gestao")document.documentElement.classList.add("scene-embedded");

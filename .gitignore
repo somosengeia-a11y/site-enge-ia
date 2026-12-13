@@ -1,0 +1,10 @@
+/work/
+/assets/software/teamcenter-source
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+node_modules/
+/.hallmark/

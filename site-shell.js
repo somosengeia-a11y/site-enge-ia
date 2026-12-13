@@ -18,4 +18,10 @@ if (menu && nav) {
       menu.focus();
     }
   });
+  document.addEventListener('click',event=>{
+    if (!nav.contains(event.target) && !menu.contains(event.target)) setOpen(false);
+  });
+  document.addEventListener('focusin',event=>{
+    if (!nav.contains(event.target) && !menu.contains(event.target)) setOpen(false);
+  });
 }

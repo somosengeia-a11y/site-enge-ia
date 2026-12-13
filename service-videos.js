@@ -1,7 +1,7 @@
 (() => {
   const videos = [...document.querySelectorAll('main video:not(.hero-background-video)')];
   if (!videos.length) return;
-  const states = new Map(videos.map(video => [video, { visible: false, userPaused: false, automaticPause: false }]));
+  const states = new Map(videos.map(video => [video, { visible: false, userPaused: matchMedia('(prefers-reduced-motion: reduce)').matches, automaticPause: false }]));
   function pauseAutomatically(video, state) {
     if (!video.paused) { state.automaticPause = true; video.pause(); }
   }
@@ -25,7 +25,7 @@
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => entries.forEach(entry => {
       const video = entry.target, state = states.get(video);
-      state.visible = entry.isIntersecting;
+      state.visible = entry.isIntersecting && entry.intersectionRatio >= .2;
       if (state.visible) playIfVisible(video, state);
       else pauseAutomatically(video, state);
     }), { threshold: 0.2 });

@@ -1,6 +1,6 @@
 (() => {
   const box=document.querySelector('#estimativa');
-  const fields=[...box.querySelectorAll('input')];
+  const fields=[...box.querySelectorAll('input[type=number]')];
   const out=box.querySelector('output');
   const finance=box.querySelector('details');
   const link=box.querySelector('#levar');
@@ -34,7 +34,7 @@
     link.hidden=false;
     preview.querySelectorAll('i').forEach((bar,i)=>{
       const minutes=i?after:before;
-      bar.style.setProperty('--length',100*minutes/Math.max(before,after)+'%');
+      bar.style.setProperty('--ratio',String(minutes/Math.max(before,after)));
       bar.previousElementSibling.querySelector('b').textContent=fmt.format(count*minutes/60)+' h';
     });
     line('strong',fmt.format(Math.abs(hours))+' h');
@@ -51,7 +51,7 @@
       line('b',cost?fmt.format(roi)+'%':'Sem custos para calcular a taxa');
       line('small','Prazo de retorno simples');
       line('b',pay);
-      summary+=' Cenário ilustrativo com hora de '+money.format(rate)+', implantação de '+money.format(setup)+', custo mensal de '+money.format(monthly)+' e aproveitamento de '+fmt.format(percent)+'%. Saldo no primeiro ano de '+money.format(net)+'.';
+      if (document.querySelector('#incluir-custos').checked) summary+=' Cenário ilustrativo com hora de '+money.format(rate)+', implantação de '+money.format(setup)+', custo mensal de '+money.format(monthly)+' e aproveitamento de '+fmt.format(percent)+'%. Saldo no primeiro ano de '+money.format(net)+'.';
     }
   }
   box.addEventListener('input',update);

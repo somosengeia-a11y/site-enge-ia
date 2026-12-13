@@ -7,7 +7,8 @@
   const videos = background ? [background, ...clips] : clips;
   const toggle = section.querySelector('.hero-showcase-toggle');
   const visible = new Set();
-  let paused = false;
+  let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (paused) toggle.textContent = 'Reproduzir animações';
 
   function refresh() {
     for (const video of videos) {
