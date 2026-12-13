@@ -1,8 +1,7 @@
 (() => {
   const videos = [...document.querySelectorAll('main video:not(.hero-background-video)')];
   if (!videos.length) return;
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const states = new Map(videos.map(video => [video, { visible: false, userPaused: reduced, automaticPause: false }]));
+  const states = new Map(videos.map(video => [video, { visible: false, userPaused: false, automaticPause: false }]));
   function pauseAutomatically(video, state) {
     if (!video.paused) { state.automaticPause = true; video.pause(); }
   }
@@ -17,10 +16,7 @@
     const state = states.get(video);
     video.muted = true;
     video.defaultMuted = true;
-    if (reduced) {
-      video.autoplay = false;
-      video.pause();
-    } else if (video.autoplay && !document.hidden) {
+    if (video.autoplay && !document.hidden) {
       video.play().catch(() => {});
     }
     video.addEventListener('pause', () => {
