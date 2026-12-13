@@ -25,3 +25,13 @@ if (menu && nav) {
     if (!nav.contains(event.target) && !menu.contains(event.target)) setOpen(false);
   });
 }
+
+if(document.querySelector('main#inicio')){
+  const followOldSection=()=>{
+    if(location.hash==='#contato'||location.hash==='#equipe'){
+      location.replace(location.hash.slice(1)+'.html'+location.search);
+    }
+  };
+  followOldSection();
+  window.addEventListener('hashchange',followOldSection);
+}
