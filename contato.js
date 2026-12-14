@@ -40,6 +40,7 @@
       }
       return;
     }
+    document.dispatchEvent(new CustomEvent('enge-contact',{detail:channel==='zap'?'whatsapp':'email'}));
     const text=encodeURIComponent(body);
     status.textContent='Confirme o envio no aplicativo. Se ele não abrir, copie a mensagem.';
     if(channel==='zap')window.open('https://wa.me/5511915025829?text='+text,'_blank','noopener,noreferrer');

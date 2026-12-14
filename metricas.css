@@ -1,0 +1,9 @@
+body .enge-consent:not([hidden]){display:flex;position:fixed;bottom:16px;left:50%;transform:translateX(-50%);width:min(870px,94vw);box-sizing:border-box;z-index:99999;gap:18px;align-items:center;border:1px solid #bbcee2;background:white;color:#112f51;border-radius:14px;box-shadow:0 6px 32px #041f4030;padding:15px 20px}
+body .enge-consent[hidden]{display:none}
+body .enge-consent p{margin:0;text-align:left;color:#102e52;font:400 15px/1.45 Outfit,system-ui}
+body .enge-consent a{color:#164f91;text-decoration:underline}
+body .enge-consent div{display:flex;gap:10px}
+body .enge-consent button{cursor:pointer;border:1px solid #205193;background:#eef5ff;color:#16477c;border-radius:8px;padding:11px 18px;font:600 15px Outfit,system-ui}
+body .enge-consent button:hover{color:white;background:#16477c}
+body .site-footer .enge-settings{font:inherit;color:inherit;background:none;border:none;text-decoration:underline;cursor:pointer;margin-left:16px;padding:6px}
+@media(max-width:720px){body .enge-consent:not([hidden]){flex-direction:column;align-items:stretch;padding:14px;gap:12px;bottom:8px}body .enge-consent button{flex:1}}
