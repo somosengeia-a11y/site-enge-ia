@@ -13,6 +13,7 @@
   const area=areas.get(new URLSearchParams(location.search).get('area'));
   if(!field.value)field.value=area?'Gostaria de '+area+'.\n\nMinha prioridade é ':'';
   const status=form.querySelector('output');
+  let sending=false;
   form.addEventListener('input',e=>{e.target.setCustomValidity('');status.textContent=''});
   form.addEventListener('submit',async e=>{
     e.preventDefault();
@@ -26,6 +27,39 @@
     const {nome,email,empresa}=form.elements;
     const body=['Olá, Enge IA! Meu nome é '+nome.value.trim()+'.',empresa.value.trim()&&'Empresa: '+empresa.value.trim(),email.value.trim()&&'E-mail: '+email.value.trim()].filter(Boolean).join('\n')+'\n\n'+field.value.trim();
     const channel=e.submitter?.value;
+    if(sending)return;
+    if(!channel || channel==='site'){
+      if(!email.value.trim() || !email.value.includes('@') || !email.value.split('@').pop().includes('.')){
+        email.setCustomValidity('Informe um e-mail para receber a resposta da equipe.');
+        email.reportValidity();
+        return;
+      }
+      const controls=[...form.querySelectorAll('button,input,textarea')];
+      const payload=JSON.stringify(Object.fromEntries(new FormData(form)));
+      sending=true;
+      controls.forEach(c=>c.disabled=true);
+      status.textContent='Enviando sua solicitação…';
+      try{
+        const result=await fetch('https://enge-ia-contato.enge-contato-api.workers.dev/contato',{
+          method:'POST',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer',
+          headers:{'Content-Type':'application/json'},body:payload,signal:AbortSignal.timeout(18000)
+        });
+        if(result.status===204){
+          form.reset();
+          field.value='';
+          status.textContent='Mensagem enviada à Enge IA. Nossa equipe responderá pelo e-mail informado.';
+          document.dispatchEvent(new Event('enge-lead'));
+        }else if(result.status===429)status.textContent='Muitas tentativas. Aguarde um minuto ou use o WhatsApp.';
+        else if(result.status===400)status.textContent='Confira seu nome, e-mail e mensagem antes de enviar.';
+        else throw new Error();
+      }catch{
+        status.textContent='Não foi possível confirmar o envio. Seus dados continuam no formulário. Tente novamente ou use o WhatsApp.';
+      }finally{
+        controls.forEach(c=>c.disabled=false);
+        sending=false;
+      }
+      return;
+    }
     if(channel==='copy'){
       try{
         await navigator.clipboard.writeText(body);

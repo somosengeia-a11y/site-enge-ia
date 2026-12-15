@@ -71,5 +71,8 @@
   document.addEventListener('enge-contact',e => {
     if (['email','whatsapp'].includes(e.detail)) contact(e.detail);
   });
+  document.addEventListener('enge-lead',()=>{
+    if(loaded && !window[disabled])tag('event','generate_lead',{method:'site'});
+  });
   apply(preference());
 })();

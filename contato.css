@@ -4,3 +4,9 @@
 .contact-direct .contact-whatsapp:hover{background:#e3f7ec;border-color:#55a978}
 .contact-direct .contact-whatsapp img{width:21px;height:21px;object-fit:contain}
 .contact-direct .contact-email-link{display:block;width:fit-content}
+
+#contact-form .contact-trap,#contact-form output:empty{display:none}
+#contact-form .direct-send{width:100%;background:#1557ac;color:white;padding:16px;font:600 17px Outfit,system-ui;border-radius:9px;border:0;cursor:pointer}
+#contact-form .direct-send:hover{background:#103e7c}
+#contact-form button:disabled{opacity:.65;cursor:wait}
+#contact-form output:not(:empty){display:block;background:#f7fbff;padding:12px 16px;border-left:4px solid #195ba9;color:#102d53;line-height:1.45}
