@@ -25,7 +25,10 @@
       }
     }
     const {nome,email,empresa}=form.elements;
-    const body=['Olá, Enge IA! Meu nome é '+nome.value.trim()+'.',empresa.value.trim()&&'Empresa: '+empresa.value.trim(),email.value.trim()&&'E-mail: '+email.value.trim()].filter(Boolean).join('\n')+'\n\n'+field.value.trim();
+    const details=[['Área de interesse','diagnostic-area'],['Softwares','diagnostic-software'],['Pessoas envolvidas','diagnostic-people'],['Frequência ou tempo gasto','diagnostic-time'],['Disponibilidade para conversar','diagnostic-availability']].map(([label,id])=>{const value=document.getElementById(id).value.trim();return value?label+': '+value:''}).filter(Boolean);
+    const message=[field.value.trim(),...details].join('\n');
+    if(message.length>1500){field.setCustomValidity('Reduza o texto para enviar os detalhes em até 1500 caracteres.');field.reportValidity();return;}
+    const body=['Olá, Enge IA! Meu nome é '+nome.value.trim()+'.',empresa.value.trim()&&'Empresa: '+empresa.value.trim(),email.value.trim()&&'E-mail: '+email.value.trim()].filter(Boolean).join('\n')+'\n\n'+message;
     const channel=e.submitter?.value;
     if(sending)return;
     if(!channel || channel==='site'){
@@ -35,7 +38,9 @@
         return;
       }
       const controls=[...form.querySelectorAll('button,input,textarea')];
-      const payload=JSON.stringify(Object.fromEntries(new FormData(form)));
+      const payloadData=Object.fromEntries(new FormData(form));
+      payloadData.mensagem=message;
+      const payload=JSON.stringify(payloadData);
       sending=true;
       controls.forEach(c=>c.disabled=true);
       status.textContent='Enviando sua solicitação…';
