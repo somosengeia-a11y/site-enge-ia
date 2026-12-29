@@ -62,3 +62,4 @@ main .home-chart{background:#f7f9fc;color:#102d53;border-radius:14px;padding:cla
   .home-people li{grid-template-columns:1fr}
   .home-button{display:block;text-align:center}
 }
+.home-offers strong a{color:inherit;text-underline-offset:4px}
